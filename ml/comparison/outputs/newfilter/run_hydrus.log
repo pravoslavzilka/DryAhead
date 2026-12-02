@@ -1,0 +1,119 @@
+  drying: node 1 period 2026-08-24 done
+1/30 zajezova node 1 2026-08-24: 478s
+  drying: node 1 period 2026-09-07 done
+2/30 zajezova node 1 2026-09-07: 36s
+3/30 zajezova node 1 2026-09-21: 1s
+  drying: node 1 period 2026-10-05 done
+4/30 zajezova node 1 2026-10-05: 44s
+  drying: node 1 period 2026-10-19 done
+5/30 zajezova node 1 2026-10-19: 57s
+  drying: node 4 period 2026-08-24 done
+6/30 zajezova node 4 2026-08-24: 38s
+  drying: node 4 period 2026-09-07 done
+7/30 zajezova node 4 2026-09-07: 45s
+  drying: node 4 period 2026-09-21 done
+8/30 zajezova node 4 2026-09-21: 56s
+  drying: node 4 period 2026-10-05 done
+9/30 zajezova node 4 2026-10-05: 54s
+  drying: node 4 period 2026-10-19 done
+10/30 zajezova node 4 2026-10-19: 59s
+  drying: node 5 period 2026-08-24 done
+11/30 zajezova node 5 2026-08-24: 32s
+  drying: node 5 period 2026-09-07 done
+12/30 zajezova node 5 2026-09-07: 37s
+  drying: node 5 period 2026-09-21 done
+13/30 zajezova node 5 2026-09-21: 50s
+  drying: node 5 period 2026-10-05 done
+14/30 zajezova node 5 2026-10-05: 51s
+  drying: node 5 period 2026-10-19 done
+15/30 zajezova node 5 2026-10-19: 62s
+  drying: node 1 period 2026-08-24 done
+16/30 openmeteo node 1 2026-08-24: 485s
+  drying: node 1 period 2026-09-07 done
+17/30 openmeteo node 1 2026-09-07: 35s
+18/30 openmeteo node 1 2026-09-21: 1s
+  drying: node 1 period 2026-10-05 done
+19/30 openmeteo node 1 2026-10-05: 43s
+  drying: node 1 period 2026-10-19 done
+20/30 openmeteo node 1 2026-10-19: 53s
+  drying: node 4 period 2026-08-24 done
+21/30 openmeteo node 4 2026-08-24: 38s
+  drying: node 4 period 2026-09-07 done
+22/30 openmeteo node 4 2026-09-07: 45s
+  drying: node 4 period 2026-09-21 done
+23/30 openmeteo node 4 2026-09-21: 56s
+  drying: node 4 period 2026-10-05 done
+24/30 openmeteo node 4 2026-10-05: 44s
+  drying: node 4 period 2026-10-19 done
+25/30 openmeteo node 4 2026-10-19: 63s
+  drying: node 5 period 2026-08-24 done
+26/30 openmeteo node 5 2026-08-24: 40s
+  drying: node 5 period 2026-09-07 done
+27/30 openmeteo node 5 2026-09-07: 44s
+  drying: node 5 period 2026-09-21 done
+28/30 openmeteo node 5 2026-09-21: 52s
+  drying: node 5 period 2026-10-05 done
+29/30 openmeteo node 5 2026-10-05: 53s
+  drying: node 5 period 2026-10-19 done
+30/30 openmeteo node 5 2026-10-19: 65s
+# Drying only, revised sensor filter, with HYDRUS-1D
+
+Written by hydrus_drying.py. RMSE / persistence RMSE, 1-14 days, geometric mean over
+nodes 1, 4, 5; seed 0. Same setup as drying.md.
+
+## Station, observed future weather: 763 forecasts
+
+| model | score 1-14 d | 95 % interval | vs split model | 3 d | 7 d | node 1 | node 4 | node 5 |
+|---|---|---|---|---|---|---|---|---|
+| split drying/wetting | 0.51 | 0.46-0.73 |  | 0.77 | 0.52 | 0.68 | 0.56 | 0.36 |
+| FAO-56 bucket | 0.55 | 0.52-0.71 | 1.08 (0.91-1.23) | 0.81 | 0.57 | 0.64 | 0.54 | 0.48 |
+| exponential drydown | 0.68 | 0.56-1.19 | 1.33 (1.05-1.82) | 1.01 | 0.60 | 0.97 | 0.93 | 0.35 |
+| SARIMAX | 0.91 | 0.73-1.21 | 1.76 (0.99-2.49) | 1.13 | 0.99 | 0.71 | 0.56 | 1.89 |
+| persistence | 1.00 | 1.00-1.00 | 1.94 (1.37-2.17) | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| average drift | 1.01 | 0.86-1.18 | 1.97 (1.19-2.29) | 0.97 | 0.98 | 1.48 | 1.01 | 0.70 |
+| GBM + forecast weather | 1.05 | 0.77-1.09 | 2.04 (1.08-2.29) | 0.84 | 0.78 | 2.50 | 0.52 | 0.88 |
+| HYDRUS-1D | 1.27 | 1.00-1.72 | 2.46 (1.39-3.20) | 1.13 | 1.33 | 3.07 | 0.77 | 0.86 |
+| soil water index | 1.65 | 1.19-2.19 | 3.21 (1.69-4.07) | 1.58 | 1.56 | 4.25 | 1.22 | 0.87 |
+
+## Station, ECMWF forecast: 763 forecasts
+
+| model | score 1-14 d | 95 % interval | vs split model | 3 d | 7 d | node 1 | node 4 | node 5 |
+|---|---|---|---|---|---|---|---|---|
+| split drying/wetting | 0.49 | 0.44-0.71 |  | 0.76 | 0.50 | 0.67 | 0.54 | 0.33 |
+| FAO-56 bucket | 0.54 | 0.51-0.70 | 1.09 (0.92-1.25) | 0.80 | 0.56 | 0.64 | 0.54 | 0.45 |
+| exponential drydown | 0.68 | 0.56-1.19 | 1.39 (1.09-1.86) | 1.01 | 0.60 | 0.97 | 0.93 | 0.35 |
+| SARIMAX | 0.92 | 0.77-1.22 | 1.87 (1.08-2.62) | 1.13 | 0.99 | 0.73 | 0.56 | 1.91 |
+| persistence | 1.00 | 1.00-1.00 | 2.03 (1.40-2.28) | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| average drift | 1.01 | 0.86-1.18 | 2.06 (1.22-2.41) | 0.97 | 0.98 | 1.48 | 1.01 | 0.70 |
+| GBM + forecast weather | 1.05 | 0.77-1.09 | 2.13 (1.11-2.41) | 0.84 | 0.78 | 2.50 | 0.52 | 0.88 |
+| HYDRUS-1D | 1.24 | 0.98-1.73 | 2.52 (1.42-3.25) | 1.12 | 1.31 | 3.05 | 0.76 | 0.82 |
+| soil water index | 1.64 | 1.19-2.20 | 3.34 (1.76-4.25) | 1.55 | 1.56 | 4.25 | 1.19 | 0.87 |
+
+## Open-Meteo, observed future weather: 763 forecasts
+
+| model | score 1-14 d | 95 % interval | vs split model | 3 d | 7 d | node 1 | node 4 | node 5 |
+|---|---|---|---|---|---|---|---|---|
+| split drying/wetting | 0.52 | 0.47-0.69 |  | 0.78 | 0.52 | 0.72 | 0.50 | 0.38 |
+| FAO-56 bucket | 0.65 | 0.58-0.84 | 1.26 (1.01-1.49) | 0.82 | 0.74 | 0.76 | 0.78 | 0.47 |
+| exponential drydown | 0.68 | 0.56-1.19 | 1.32 (1.03-1.91) | 1.01 | 0.60 | 0.97 | 0.93 | 0.35 |
+| soil water index | 0.96 | 0.92-1.28 | 1.86 (1.67-2.25) | 1.31 | 0.87 | 1.29 | 0.76 | 0.91 |
+| persistence | 1.00 | 1.00-1.00 | 1.93 (1.45-2.12) | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| average drift | 1.01 | 0.86-1.18 | 1.96 (1.27-2.26) | 0.97 | 0.98 | 1.48 | 1.01 | 0.70 |
+| GBM + forecast weather | 1.06 | 0.74-1.10 | 2.05 (1.12-2.27) | 0.85 | 0.76 | 2.47 | 0.53 | 0.90 |
+| SARIMAX | 1.80 | 0.89-2.13 | 3.47 (1.34-4.04) | 1.65 | 1.73 | 7.03 | 0.52 | 1.59 |
+| HYDRUS-1D | 2.24 | 0.91-2.93 | 4.34 (1.36-5.82) | 1.56 | 2.90 | 4.83 | 1.40 | 1.67 |
+
+## Open-Meteo, ECMWF forecast: 763 forecasts
+
+| model | score 1-14 d | 95 % interval | vs split model | 3 d | 7 d | node 1 | node 4 | node 5 |
+|---|---|---|---|---|---|---|---|---|
+| split drying/wetting | 0.50 | 0.45-0.70 |  | 0.77 | 0.51 | 0.70 | 0.53 | 0.33 |
+| FAO-56 bucket | 0.62 | 0.56-0.84 | 1.26 (1.01-1.48) | 0.81 | 0.70 | 0.74 | 0.79 | 0.42 |
+| exponential drydown | 0.68 | 0.56-1.19 | 1.38 (1.08-1.88) | 1.01 | 0.60 | 0.97 | 0.93 | 0.35 |
+| soil water index | 0.96 | 0.92-1.27 | 1.93 (1.67-2.25) | 1.30 | 0.87 | 1.28 | 0.75 | 0.91 |
+| persistence | 1.00 | 1.00-1.00 | 2.01 (1.42-2.25) | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
+| average drift | 1.01 | 0.86-1.18 | 2.04 (1.24-2.38) | 0.97 | 0.98 | 1.48 | 1.01 | 0.70 |
+| GBM + forecast weather | 1.06 | 0.74-1.10 | 2.13 (1.09-2.41) | 0.85 | 0.76 | 2.47 | 0.53 | 0.90 |
+| SARIMAX | 2.09 | 0.98-2.31 | 4.21 (1.39-4.84) | 1.76 | 1.98 | 9.50 | 0.57 | 1.69 |
+| HYDRUS-1D | 2.12 | 0.90-2.77 | 4.26 (1.31-5.82) | 1.54 | 2.74 | 4.44 | 1.40 | 1.53 |
+

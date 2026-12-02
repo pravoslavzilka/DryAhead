@@ -1,0 +1,10 @@
+method,band,n,bias_pts,rmse_pts
+M1 straight line dry->water,0-11.0,16,+19.11,23.48
+M1 straight line dry->water,11-17.0,6,+40.92,41.10
+M1 straight line dry->water,17-26.5,9,+35.86,36.74
+M2 saturating curve (leave-one-out),0-11.0,16,+0.31,0.99
+M2 saturating curve (leave-one-out),11-17.0,6,-0.28,1.96
+M2 saturating curve (leave-one-out),17-26.5,9,-6.43,7.00
+M3 line fitted on 0-11 %, extrapolated,0-11.0,16,-0.08,1.15
+M3 line fitted on 0-11 %, extrapolated,11-17.0,6,-3.03,3.30
+M3 line fitted on 0-11 %, extrapolated,17-26.5,9,-10.13,10.26

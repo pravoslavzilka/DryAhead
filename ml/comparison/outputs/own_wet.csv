@@ -1,0 +1,1429 @@
+source,protocol,node,model,event,mm,obs,pred,responded,threshold,chosen
+zajezova,leave-one-event-out,1,no response,2026-07-01,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-07-01,0.7,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-07-01,0.7,0.0,1.241153278276248,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-07-01,0.7,0.0,1.241153278276248,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-07-01,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-01,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-07-12,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-07-12,0.7,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-07-12,0.7,0.0,1.241153278276248,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-07-12,0.7,0.0,1.241153278276248,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-07-12,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-12,0.7,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-07-15,24.7,58.5,0.0,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,mean past rise,2026-07-15,24.7,58.5,21.236842105263158,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-07-15,24.7,58.5,36.53911601675007,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,threshold,2026-07-15,24.7,58.5,36.53911601675007,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,store,2026-07-15,24.7,58.5,84.67048181660785,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-15,24.7,58.5,0.0,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,no response,2026-07-17,5.7,45.75,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-07-17,5.7,45.75,21.907894736842106,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-07-17,5.7,45.75,9.466459639293515,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-07-17,5.7,45.75,9.466459639293515,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-07-17,5.7,45.75,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-17,5.7,45.75,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-07-23,2.5,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-07-23,2.5,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-07-23,2.5,0.0,4.446542211227014,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-07-23,2.5,0.0,4.446542211227014,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-07-23,2.5,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-23,2.5,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-08-17,1.7999999999999998,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-08-17,1.7999999999999998,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-08-17,1.7999999999999998,0.0,3.1962908397607968,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-08-17,1.7999999999999998,0.0,3.1962908397607968,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-08-17,1.7999999999999998,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-17,1.7999999999999998,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-08-20,11.0,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-08-20,11.0,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-08-20,11.0,0.0,20.863648986392526,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-08-20,11.0,0.0,20.863648986392526,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-08-20,11.0,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-20,11.0,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-08-21,12.8,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,mean past rise,2026-08-21,12.8,0.0,24.31578947368421,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-08-21,12.8,0.0,24.894710614366,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,threshold,2026-08-21,12.8,0.0,24.894710614366,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,store,2026-08-21,12.8,0.0,44.91906127939366,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-21,12.8,0.0,24.894710614366,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,no response,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-08-25,0.2,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-08-25,0.2,0.0,0.35452893848948686,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-08-25,0.2,0.0,0.35452893848948686,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-08-25,0.2,0.0,13.03125,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-08-25,0.2,0.0,0.3637366855388159,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,threshold,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,store,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,0.3637366855388159,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-08-25,0.2,0.0,13.03125,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-08-25,0.2,0.0,0.9093417138470397,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,store,2026-08-25,0.2,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,0.9093417138470397,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,no response,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-09-01,0.5,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-09-01,0.5,0.0,0.886422997680111,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-09-01,0.5,0.0,0.886422997680111,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-09-01,0.5,0.0,11.583333333333334,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-09-01,0.5,0.0,0.9093029330547049,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,threshold,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,store,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.9093029330547049,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-09-01,0.5,0.0,11.583333333333334,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,store,2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,no response,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-09-03,1.1,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-09-03,1.1,0.0,1.9511435017611036,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-09-03,1.1,0.0,1.9511435017611036,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-09-03,1.1,0.0,10.425,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-09-03,1.1,0.0,1.9999333816538352,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,threshold,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,store,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,1.9999333816538352,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-09-03,1.1,0.0,10.425,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-03,1.1,0.0,2.181745507258729,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,store,2026-09-03,1.1,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,2.181745507258729,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,no response,2026-09-11,22.900000000000002,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,mean past rise,2026-09-11,22.900000000000002,0.0,24.31578947368421,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-09-11,22.900000000000002,0.0,56.65765582195679,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,threshold,2026-09-11,22.900000000000002,0.0,56.65765582195679,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,store,2026-09-11,22.900000000000002,0.0,66.69480618962761,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,0.0,56.65765582195679,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,no response,2026-09-11,22.900000000000002,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-09-11,22.900000000000002,0.0,9.477272727272727,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-09-11,22.900000000000002,0.0,41.58134800242718,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,threshold,2026-09-11,22.900000000000002,0.0,43.66901408450719,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,store,2026-09-11,22.900000000000002,0.0,21.639793225660725,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,0.0,41.58134800242718,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-09-11,22.900000000000002,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-09-11,22.900000000000002,0.0,9.477272727272727,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-11,22.900000000000002,0.0,31.412983425414417,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-09-11,22.900000000000002,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,store,2026-09-11,22.900000000000002,0.0,0.0,False,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,0.0,31.412983425414417,False,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,no response,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-09-21,4.8,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-09-21,4.8,0.0,8.615842841812496,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-09-21,4.8,0.0,8.615842841812496,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-09-21,4.8,0.0,8.6875,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-09-21,4.8,0.0,5.593305096324632,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,threshold,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,store,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-09-21,4.8,0.0,8.6875,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-21,4.8,0.0,8.156903265473423,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,store,2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-09-24,1.8,74.5,20.394736842105264,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-09-24,1.8,74.5,3.0655494410260746,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-09-24,1.8,74.5,3.0655494410260746,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-09-24,1.8,74.5,8.01923076923077,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-09-24,1.8,74.5,2.064986817680453,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,threshold,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,store,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-09-24,1.8,74.5,8.01923076923077,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-24,1.8,74.5,1.9502653278093165,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,store,2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-24,1.8,74.5,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-10-08,2.9000000000000004,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,5.164040476462056,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-10-08,2.9000000000000004,0.0,5.164040476462056,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-10-08,2.9000000000000004,0.0,12.767857142857142,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,3.5806751986470644,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,threshold,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,store,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-10-08,2.9000000000000004,0.0,12.767857142857142,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,12.71757053312578,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,store,2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,0.0,False,43.299999999999955,no response
+zajezova,leave-one-event-out,1,no response,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-10-22,16.6,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-10-22,16.6,0.0,34.57700518450778,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-10-22,16.6,0.0,34.57700518450778,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-22,16.6,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-10-22,16.6,0.0,11.916666666666666,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-10-22,16.6,0.0,20.38124712210295,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,threshold,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,store,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-10-22,16.6,0.0,11.916666666666666,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-22,16.6,0.0,23.327933453009397,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,store,2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-22,16.6,0.0,0.0,False,43.299999999999955,no response
+zajezova,leave-one-event-out,1,no response,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-10-24,3.9000000000000004,190.5,14.289473684210526,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-10-24,3.9000000000000004,190.5,5.390839407502674,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-10-24,3.9000000000000004,190.5,5.390839407502674,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-10-24,3.9000000000000004,190.5,11.916666666666666,True,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-10-24,3.9000000000000004,190.5,4.788365287722982,True,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,threshold,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,store,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-10-24,3.9000000000000004,190.5,11.916666666666666,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-24,3.9000000000000004,190.5,4.174472302117471,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,store,2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,190.5,0.0,True,43.299999999999955,no response
+zajezova,leave-one-event-out,1,no response,2026-10-25,7.5,92.75,0.0,True,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,mean past rise,2026-10-25,7.5,92.75,19.43421052631579,True,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-10-25,7.5,92.75,10.802190739615119,True,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,threshold,2026-10-25,7.5,92.75,10.802190739615119,True,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,store,2026-10-25,7.5,92.75,46.498881260625765,True,43.299999999999955,linear (gain x rain)
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-25,7.5,92.75,10.802190739615119,True,43.299999999999955,linear (gain x rain)
+zajezova,"walk-forward, measured rain",1,no response,2026-10-25,7.5,92.75,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-10-25,7.5,92.75,11.171875,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-10-25,7.5,92.75,7.778071362137462,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,threshold,2026-10-25,7.5,92.75,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,store,2026-10-25,7.5,92.75,71.11109835733089,True,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-25,7.5,92.75,71.11109835733089,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-10-25,7.5,92.75,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-10-25,7.5,92.75,11.171875,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-25,7.5,92.75,5.0816732899298085,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-10-25,7.5,92.75,0.0,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,store,2026-10-25,7.5,92.75,1.3073519975633487,True,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-25,7.5,92.75,1.3073519975633487,True,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-11-03,1.9000000000000001,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-11-03,1.9000000000000001,0.0,3.3745388353459287,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-11-03,1.9000000000000001,0.0,3.3745388353459287,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-11-03,1.9000000000000001,0.0,25.666666666666668,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-11-03,1.9000000000000001,0.0,3.3751970999886254,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,threshold,2026-11-03,1.9000000000000001,0.0,3.3751970999886254,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,store,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-11-03,1.9000000000000001,0.0,25.666666666666668,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-11-03,1.9000000000000001,0.0,2.3093453842027434,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-11-03,1.9000000000000001,0.0,2.3093453842027434,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,store,2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-11-03,1.9000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,no response,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,mean past rise,2026-11-06,0.6000000000000001,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,linear (gain x rain),2026-11-06,0.6000000000000001,0.0,1.063770874794495,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,threshold,2026-11-06,0.6000000000000001,0.0,1.063770874794495,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,store,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,no response,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,mean past rise,2026-11-06,0.6000000000000001,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,linear (gain x rain),2026-11-06,0.6000000000000001,0.0,1.063770874794495,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,threshold,2026-11-06,0.6000000000000001,0.0,1.063770874794495,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,store,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,no response,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,mean past rise,2026-11-06,0.6000000000000001,0.0,24.31578947368421,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,threshold,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,store,2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-11-06,0.6000000000000001,0.0,0.0,False,43.299999999999955,store
+zajezova,leave-one-event-out,4,no response,2026-07-01,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-07-01,0.7,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-07-01,0.7,0.0,24.670305746249692,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-07-01,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-07-01,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-01,0.7,0.0,24.670305746249692,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-07-12,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-07-12,0.7,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-07-12,0.7,0.0,24.670305746249692,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-07-12,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-07-12,0.7,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-12,0.7,0.0,24.670305746249692,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-07-15,24.7,937.5,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-07-15,24.7,937.5,95.20588235294117,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-07-15,24.7,937.5,786.511171792364,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-07-15,24.7,937.5,899.3888360010336,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-07-15,24.7,937.5,898.5511410522204,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-15,24.7,937.5,786.511171792364,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-07-17,5.7,74.25,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-07-17,5.7,74.25,145.98529411764707,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-07-17,5.7,74.25,98.25,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-07-17,5.7,74.25,98.25,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-07-17,5.7,74.25,98.25,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-17,5.7,74.25,98.25,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-07-23,2.5,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-07-23,2.5,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-07-23,2.5,0.0,88.57150518494177,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-07-23,2.5,0.0,4.138476262451073,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-07-23,2.5,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-23,2.5,0.0,88.57150518494177,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-08-17,1.7999999999999998,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-08-17,1.7999999999999998,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-08-17,1.7999999999999998,0.0,63.59674189114148,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-08-17,1.7999999999999998,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-08-17,1.7999999999999998,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-17,1.7999999999999998,0.0,63.59674189114148,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-08-20,11.0,521.0,0.0,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,mean past rise,2026-08-20,11.0,521.0,119.70588235294117,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-08-20,11.0,521.0,371.03338839452556,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,threshold,2026-08-20,11.0,521.0,323.8046506369186,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,store,2026-08-20,11.0,521.0,146.22985270970648,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-20,11.0,521.0,146.22985270970648,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-08-21,12.8,43.75,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-08-21,12.8,43.75,147.77941176470588,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-08-21,12.8,43.75,65.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-08-21,12.8,43.75,65.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-08-21,12.8,43.75,65.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-21,12.8,43.75,65.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,no response,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-08-25,0.2,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-08-25,0.2,0.0,7.0457796657862035,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,7.0457796657862035,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-08-25,0.2,0.0,197.0625,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-08-25,0.2,0.0,8.718338784513588,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-08-25,0.2,0.0,197.0625,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-08-25,0.2,0.0,21.795846961283967,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-09-01,0.5,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-09-01,0.5,0.0,17.617807404582926,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,17.617807404582926,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-09-01,0.5,0.0,175.16666666666666,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-09-01,0.5,0.0,21.789217549996216,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-09-01,0.5,0.0,175.16666666666666,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-09-03,1.1,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-09-03,1.1,0.0,38.79298649729219,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,38.79298649729219,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-09-03,1.1,0.0,157.65,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-09-03,1.1,0.0,47.84532483302989,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-09-03,1.1,0.0,157.65,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-03,1.1,0.0,52.19489981785078,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-09-11,22.900000000000002,185.0,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-09-11,22.900000000000002,185.0,139.47058823529412,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-09-11,22.900000000000002,185.0,0.0,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-09-11,22.900000000000002,185.0,143.3181818181818,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-09-11,22.900000000000002,185.0,0.0,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-09-11,22.900000000000002,185.0,143.3181818181818,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,185.0,202.5,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-09-21,4.8,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-09-21,4.8,0.0,141.5,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-09-21,4.8,0.0,120.30573215336508,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-09-21,4.8,0.0,55.45207066061902,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,141.5,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-09-21,4.8,0.0,146.79166666666666,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-09-21,4.8,0.0,141.5,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-09-21,4.8,0.0,146.79166666666666,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-21,4.8,0.0,141.5,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-09-21,4.8,0.0,141.5,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-09-24,1.8,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-09-24,1.8,0.0,63.59674189114147,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,63.59674189114147,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-09-24,1.8,0.0,135.5,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-09-24,1.8,0.0,77.57990524178385,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-09-24,1.8,0.0,135.5,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-24,1.8,0.0,73.26991050612918,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-10-08,2.9000000000000004,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,102.94592845644459,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-10-08,2.9000000000000004,0.0,20.698535790412944,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-10-08,2.9000000000000004,0.0,3.320313126538302,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,102.94592845644459,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-10-08,2.9000000000000004,0.0,125.82142857142857,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,122.01673885911384,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-10-08,2.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-10-08,2.9000000000000004,0.0,125.82142857142857,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-08,2.9000000000000004,0.0,290.5,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-10-08,2.9000000000000004,0.0,290.5,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-10-08,2.9000000000000004,0.0,138.28904358200688,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-08,2.9000000000000004,0.0,138.28904358200688,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-10-22,16.6,435.75,0.0,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,mean past rise,2026-10-22,16.6,435.75,124.72058823529412,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-10-22,16.6,435.75,634.485305687688,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,threshold,2026-10-22,16.6,435.75,880.5,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,store,2026-10-22,16.6,435.75,807.6746844977122,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-22,16.6,435.75,807.6746844977122,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,no response,2026-10-22,16.6,435.75,0.0,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-10-22,16.6,435.75,117.43333333333334,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-10-22,16.6,435.75,635.380941023705,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-10-22,16.6,435.75,880.5,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-10-22,16.6,435.75,880.5,True,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-22,16.6,435.75,880.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-10-22,16.6,435.75,0.0,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-10-22,16.6,435.75,117.43333333333334,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-22,16.6,435.75,727.2432457500237,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-10-22,16.6,435.75,880.5,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-10-22,16.6,435.75,389.0586380375167,True,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-22,16.6,435.75,389.0586380375167,True,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-10-24,3.9000000000000004,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-10-24,3.9000000000000004,0.0,139.3109813901263,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-10-24,3.9000000000000004,0.0,76.8090001178411,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-10-24,3.9000000000000004,0.0,96.83466700794541,False,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,0.0,139.3109813901263,False,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-10-24,3.9000000000000004,0.0,117.43333333333334,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-10-24,3.9000000000000004,0.0,149.27624518026803,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,threshold,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,store,2026-10-24,3.9000000000000004,0.0,225.0934684037986,False,30.800000000000182,store
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,0.0,225.0934684037986,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-10-24,3.9000000000000004,0.0,117.43333333333334,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-24,3.9000000000000004,0.0,130.13826502895162,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,store,2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,0.0,0.0,False,30.800000000000182,store
+zajezova,leave-one-event-out,4,no response,2026-10-25,7.5,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,mean past rise,2026-10-25,7.5,358.75,129.25,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,linear (gain x rain),2026-10-25,7.5,358.75,259.1204518498679,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,threshold,2026-10-25,7.5,358.75,170.22057385429167,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,store,2026-10-25,7.5,358.75,252.05936728915393,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-25,7.5,358.75,259.1204518498679,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,no response,2026-10-25,7.5,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,mean past rise,2026-10-25,7.5,358.75,137.328125,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,linear (gain x rain),2026-10-25,7.5,358.75,262.9458782649209,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,threshold,2026-10-25,7.5,358.75,195.3850802644004,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,store,2026-10-25,7.5,358.75,253.74662320023452,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-25,7.5,358.75,262.9458782649209,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,no response,2026-10-25,7.5,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,mean past rise,2026-10-25,7.5,358.75,137.328125,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-25,7.5,358.75,171.79130713308166,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,threshold,2026-10-25,7.5,358.75,87.29971671388104,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,store,2026-10-25,7.5,358.75,30.520492934470578,True,30.800000000000182,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-25,7.5,358.75,171.79130713308166,True,30.800000000000182,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-07-01,0.7,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-07-01,0.7,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-07-01,0.7,0.0,11.04673621208903,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-07-01,0.7,0.0,11.04673621208903,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-07-01,0.7,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-01,0.7,0.0,11.04673621208903,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-07-15,24.7,271.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-07-15,24.7,271.25,113.328125,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-07-15,24.7,271.25,448.59655065587265,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-07-15,24.7,271.25,448.59655065587265,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-07-15,24.7,271.25,551.7716977943718,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-15,24.7,271.25,448.59655065587265,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-07-17,5.7,137.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-07-17,5.7,137.25,121.703125,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-07-17,5.7,137.25,89.07582820181685,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-07-17,5.7,137.25,89.07582820181685,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-07-17,5.7,137.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-17,5.7,137.25,89.07582820181685,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-07-23,2.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-07-23,2.5,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-07-23,2.5,0.0,39.57677756835751,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-07-23,2.5,0.0,39.57677756835751,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-07-23,2.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-23,2.5,0.0,39.57677756835751,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-08-17,1.7999999999999998,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-08-17,1.7999999999999998,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-08-17,1.7999999999999998,0.0,28.448499012795477,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-08-17,1.7999999999999998,0.0,28.448499012795477,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-08-17,1.7999999999999998,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-17,1.7999999999999998,0.0,28.448499012795477,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-08-20,11.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-08-20,11.0,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-08-20,11.0,0.0,185.7845631520662,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-08-20,11.0,0.0,185.7845631520662,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-08-20,11.0,0.0,185.7845631520662,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-20,11.0,0.0,185.7845631520662,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-08-21,12.8,167.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-08-21,12.8,167.25,119.828125,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-08-21,12.8,167.25,205.34146312303474,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-08-21,12.8,167.25,205.34146312303474,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-08-21,12.8,167.25,331.7394440900069,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-21,12.8,167.25,205.34146312303474,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-08-25,0.2,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-08-25,0.2,0.0,3.155437043328651,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-08-25,0.2,0.0,3.155437043328651,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,3.155437043328651,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-08-25,0.2,0.0,82.25,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-08-25,0.2,0.0,2.053125666737785,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,2.053125666737785,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-08-25,0.2,0.0,82.25,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-08-25,0.2,0.0,5.1328141668444625,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-08-25,0.2,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-08-25,0.2,0.0,5.1328141668444625,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-09-01,0.5,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-09-01,0.5,0.0,7.889494677230526,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-09-01,0.5,0.0,7.889494677230526,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,7.889494677230526,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-09-01,0.5,0.0,71.96875,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-09-01,0.5,0.0,5.132595152756441,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,5.132595152756441,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-09-01,0.5,0.0,71.96875,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-01,0.5,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-09-03,1.1,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-09-03,1.1,0.0,17.365966308724104,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-09-03,1.1,0.0,17.365966308724104,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,17.365966308724104,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-09-03,1.1,0.0,63.97222222222222,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-09-03,1.1,0.0,11.288698823705058,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-09-03,1.1,0.0,1.0954280732767507,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,11.288698823705058,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-09-03,1.1,0.0,63.97222222222222,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-03,1.1,0.0,12.314944171314608,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-09-03,1.1,0.0,2.190856146553499,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-09-03,1.1,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-03,1.1,0.0,12.314944171314608,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-09-11,22.900000000000002,312.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-09-11,22.900000000000002,312.0,110.78125,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-09-11,22.900000000000002,312.0,380.986536893522,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-09-11,22.900000000000002,312.0,380.986536893522,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-09-11,22.900000000000002,312.0,360.05091855511085,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,312.0,380.986536893522,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-09-11,22.900000000000002,312.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-09-11,22.900000000000002,312.0,57.575,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-09-11,22.900000000000002,312.0,234.70731707317046,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-09-11,22.900000000000002,312.0,239.89584342309192,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-09-11,22.900000000000002,312.0,207.04094341802013,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,312.0,234.70731707317046,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-09-11,22.900000000000002,312.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-09-11,22.900000000000002,312.0,57.575,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-11,22.900000000000002,312.0,177.31164128235147,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-09-11,22.900000000000002,312.0,178.55261405463003,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-09-11,22.900000000000002,312.0,48.05767900380289,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-11,22.900000000000002,312.0,177.31164128235147,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-09-21,4.8,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-09-21,4.8,0.0,76.6908681891865,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-09-21,4.8,0.0,76.6908681891865,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,76.6908681891865,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-09-21,4.8,0.0,80.70454545454545,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-09-21,4.8,0.0,55.00231666564154,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-09-21,4.8,0.0,42.3253816793893,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,55.00231666564154,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-09-21,4.8,0.0,80.70454545454545,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-21,4.8,0.0,80.21171180406058,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-09-21,4.8,0.0,69.71239335428825,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-09-21,4.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-21,4.8,0.0,80.21171180406058,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-09-24,1.8,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-09-24,1.8,0.0,28.44849901279548,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-09-24,1.8,0.0,28.44849901279548,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,28.44849901279548,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-09-24,1.8,0.0,73.97916666666667,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-09-24,1.8,0.0,20.30614592794427,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,20.30614592794427,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-09-24,1.8,0.0,73.97916666666667,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-24,1.8,0.0,19.178026709725145,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-09-24,1.8,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-24,1.8,0.0,19.178026709725145,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-10-16,0.3,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-10-16,0.3,0.0,4.733284420753452,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-10-16,0.3,0.0,4.733284420753452,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-16,0.3,0.0,4.733284420753452,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-10-16,0.3,0.0,68.28846153846153,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-10-16,0.3,0.0,3.3769963547016246,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-16,0.3,0.0,3.3769963547016246,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-10-16,0.3,0.0,68.28846153846153,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-16,0.3,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-10-22,16.6,443.0,0.0,True,18.460000000000036,store
+zajezova,leave-one-event-out,5,mean past rise,2026-10-22,16.6,443.0,102.59375,True,18.460000000000036,store
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-10-22,16.6,443.0,229.92845933100173,True,18.460000000000036,store
+zajezova,leave-one-event-out,5,threshold,2026-10-22,16.6,443.0,229.92845933100173,True,18.460000000000036,store
+zajezova,leave-one-event-out,5,store,2026-10-22,16.6,443.0,0.0,True,18.460000000000036,store
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-22,16.6,443.0,0.0,True,18.460000000000036,store
+zajezova,"walk-forward, measured rain",5,no response,2026-10-22,16.6,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-10-22,16.6,443.0,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-10-22,16.6,443.0,186.84917566188693,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-10-22,16.6,443.0,186.19055467966172,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-10-22,16.6,443.0,142.4361400980912,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-22,16.6,443.0,186.84917566188693,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-10-22,16.6,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-10-22,16.6,443.0,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-22,16.6,443.0,213.86351431179827,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-10-22,16.6,443.0,217.65938082270313,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-10-22,16.6,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-22,16.6,443.0,213.86351431179827,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-10-24,3.9000000000000004,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-10-24,3.9000000000000004,221.5,116.4375,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-10-24,3.9000000000000004,221.5,60.19388110832341,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-10-24,3.9000000000000004,221.5,60.19388110832341,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-10-24,3.9000000000000004,221.5,62.43334295258102,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,221.5,60.19388110832341,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-10-24,3.9000000000000004,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-10-24,3.9000000000000004,221.5,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-10-24,3.9000000000000004,221.5,43.898300306105966,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-10-24,3.9000000000000004,221.5,19.66801633940089,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-10-24,3.9000000000000004,221.5,44.39283056430515,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,221.5,43.898300306105966,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-10-24,3.9000000000000004,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-10-24,3.9000000000000004,221.5,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-24,3.9000000000000004,221.5,38.27031308737443,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-10-24,3.9000000000000004,221.5,13.112010892933927,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-10-24,3.9000000000000004,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-24,3.9000000000000004,221.5,38.27031308737443,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,no response,2026-10-25,7.5,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,mean past rise,2026-10-25,7.5,532.25,97.015625,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,linear (gain x rain),2026-10-25,7.5,532.25,105.24916453705521,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,threshold,2026-10-25,7.5,532.25,105.24916453705521,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,store,2026-10-25,7.5,532.25,96.59444812841761,True,18.460000000000036,linear (gain x rain)
+zajezova,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-25,7.5,532.25,105.24916453705521,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,no response,2026-10-25,7.5,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,mean past rise,2026-10-25,7.5,532.25,88.71666666666667,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,linear (gain x rain),2026-10-25,7.5,532.25,102.48578097029294,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,threshold,2026-10-25,7.5,532.25,87.2724630021142,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,store,2026-10-25,7.5,532.25,95.39282475979695,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-25,7.5,532.25,102.48578097029294,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,no response,2026-10-25,7.5,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,mean past rise,2026-10-25,7.5,532.25,88.71666666666667,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-25,7.5,532.25,66.95737690059138,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,threshold,2026-10-25,7.5,532.25,47.46397110641299,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,store,2026-10-25,7.5,532.25,11.473792231643314,True,18.460000000000036,linear (gain x rain)
+zajezova,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-25,7.5,532.25,66.95737690059138,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,1,no response,2026-07-01,0.9500000000000001,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-07-01,0.9500000000000001,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-07-01,0.9500000000000001,0.0,3.77628267468608,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-07-01,0.9500000000000001,0.0,3.77628267468608,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-07-01,0.9500000000000001,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-01,0.9500000000000001,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-07-12,0.9416666666666668,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-07-12,0.9416666666666668,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-07-12,0.9416666666666668,0.0,3.742896237256305,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-07-12,0.9416666666666668,0.0,3.742896237256305,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-07-12,0.9416666666666668,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-12,0.9416666666666668,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-07-15,0.21666666666666667,58.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-07-15,0.21666666666666667,58.5,21.236842105263158,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-07-15,0.21666666666666667,58.5,0.8458990812540801,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-07-15,0.21666666666666667,58.5,0.8458990812540801,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-07-15,0.21666666666666667,58.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-15,0.21666666666666667,58.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-07-17,0.11666666666666665,45.75,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-07-17,0.11666666666666665,45.75,21.907894736842106,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-07-17,0.11666666666666665,45.75,0.45919125256105237,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-07-17,0.11666666666666665,45.75,0.45919125256105237,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-07-17,0.11666666666666665,45.75,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-17,0.11666666666666665,45.75,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-07-23,0.9208333333333332,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-07-23,0.9208333333333332,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-07-23,0.9208333333333332,0.0,3.6594603609910985,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-07-23,0.9208333333333332,0.0,3.6594603609910985,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-07-23,0.9208333333333332,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-07-23,0.9208333333333332,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-08-17,5.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-08-17,5.775,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-08-17,5.775,0.0,26.805598555443133,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-08-17,5.775,0.0,26.805598555443133,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-08-17,5.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-17,5.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-08-20,2.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-08-20,2.775,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-08-20,2.775,0.0,11.372921554230109,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-08-20,2.775,0.0,11.372921554230109,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-08-20,2.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-20,2.775,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-08-21,1.0625,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-08-21,1.0625,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-08-21,1.0625,0.0,4.227710609187805,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-08-21,1.0625,0.0,4.227710609187805,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-08-21,1.0625,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-21,1.0625,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-08-25,0.024999999999999998,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,0.09898075050292018,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-08-25,0.024999999999999998,0.0,0.09898075050292018,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-08-25,0.024999999999999998,0.0,13.03125,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,0.010034174530729172,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-08-25,0.024999999999999998,0.0,0.010034174530729172,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-08-25,0.024999999999999998,0.0,0.010034174530729172,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-08-25,0.024999999999999998,0.0,13.03125,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,0.20068349061458346,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-08-25,0.024999999999999998,0.0,0.20068349061458346,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-08-25,0.024999999999999998,0.0,0.008361812108940977,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-09-01,0.0,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-09-01,0.0,0.0,11.583333333333334,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-09-01,0.0,0.0,11.583333333333334,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-09-03,0.15,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-09-03,0.15,0.0,0.5939417802473165,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-09-03,0.15,0.0,0.5939417802473165,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-09-03,0.15,0.0,10.425,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-09-03,0.15,0.0,0.06020420873949414,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-09-03,0.15,0.0,0.06020420873949414,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-09-03,0.15,0.0,0.06020420873949414,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-09-03,0.15,0.0,10.425,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-03,0.15,0.0,0.48163366991595313,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-09-03,0.15,0.0,0.48163366991595313,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-09-03,0.15,0.0,0.08027227831932553,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-09-11,10.0,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-09-11,10.0,0.0,70.80756359941122,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-09-11,10.0,0.0,70.80756359941122,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-09-11,10.0,0.0,129.96101103166174,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-09-11,10.0,0.0,9.477272727272727,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-09-11,10.0,0.0,4.01160268460973,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-09-11,10.0,0.0,4.01160268460973,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-09-11,10.0,0.0,4.01160268460973,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-09-11,10.0,0.0,9.477272727272727,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-11,10.0,0.0,6.940072644374832,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-09-11,10.0,0.0,6.940072644374832,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-09-11,10.0,0.0,5.765007358007899,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-11,10.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-09-21,2.883333333333333,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-09-21,2.883333333333333,0.0,11.850057647401302,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-09-21,2.883333333333333,0.0,11.850057647401302,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-09-21,2.883333333333333,0.0,8.6875,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-09-21,2.883333333333333,0.0,0.3584242978144944,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-09-21,2.883333333333333,0.0,0.3584242978144944,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-09-21,2.883333333333333,0.0,0.3584242978144944,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-09-21,2.883333333333333,0.0,8.6875,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-21,2.883333333333333,0.0,0.8701630351565761,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-09-21,2.883333333333333,0.0,0.8701630351565761,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-09-21,2.883333333333333,0.0,0.657801818243364,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-09-24,0.04166666666666667,74.5,20.394736842105264,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-09-24,0.04166666666666667,74.5,0.1643985271890496,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-09-24,0.04166666666666667,74.5,0.1643985271890496,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-09-24,0.04166666666666667,74.5,8.01923076923077,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-09-24,0.04166666666666667,74.5,0.004898493648049155,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-09-24,0.04166666666666667,74.5,0.004898493648049155,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-09-24,0.04166666666666667,74.5,0.004898493648049155,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-09-24,0.04166666666666667,74.5,8.01923076923077,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-09-24,0.04166666666666667,74.5,0.19985854084040552,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-09-24,0.04166666666666667,74.5,0.19985854084040552,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-09-24,0.04166666666666667,74.5,0.08327439201683562,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,74.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-10-08,1.5791666666666666,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,6.321766600085598,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-10-08,1.5791666666666666,0.0,6.321766600085598,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-10-08,1.5791666666666666,0.0,12.767857142857142,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,0.2176447566089569,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-10-08,1.5791666666666666,0.0,0.2176447566089569,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-10-08,1.5791666666666666,0.0,0.2176447566089569,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-10-08,1.5791666666666666,0.0,12.767857142857142,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,1.4195721328162045,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-10-08,1.5791666666666666,0.0,1.4195721328162045,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-10-08,1.5791666666666666,0.0,0.5352108526637146,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-10-22,6.3999999999999995,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-10-22,6.3999999999999995,0.0,30.922767921189937,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-10-22,6.3999999999999995,0.0,30.922767921189937,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-10-22,6.3999999999999995,0.0,11.916666666666666,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-10-22,6.3999999999999995,0.0,0.8679375838944977,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-10-22,6.3999999999999995,0.0,0.8679375838944977,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-10-22,6.3999999999999995,0.0,0.8679375838944977,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-10-22,6.3999999999999995,0.0,11.916666666666666,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-22,6.3999999999999995,0.0,2.5766897021867905,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-10-22,6.3999999999999995,0.0,2.5766897021867905,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-10-22,6.3999999999999995,0.0,0.8588965673955967,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-10-24,2.5708333333333333,190.5,14.289473684210526,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-10-24,2.5708333333333333,190.5,4.766887945712993,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-10-24,2.5708333333333333,190.5,4.766887945712993,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-10-24,2.5708333333333333,190.5,37.286566091954505,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-10-24,2.5708333333333333,190.5,11.916666666666666,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-10-24,2.5708333333333333,190.5,0.34864419873887054,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-10-24,2.5708333333333333,190.5,0.34864419873887054,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-10-24,2.5708333333333333,190.5,0.34864419873887054,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-10-24,2.5708333333333333,190.5,11.916666666666666,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-24,2.5708333333333333,190.5,0.461091841443952,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-10-24,2.5708333333333333,190.5,0.461091841443952,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-10-24,2.5708333333333333,190.5,0.16612867816730623,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,190.5,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-10-25,4.175,92.75,19.43421052631579,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-10-25,4.175,92.75,10.185253202610232,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-10-25,4.175,92.75,10.185253202610232,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-10-25,4.175,92.75,473.867047891345,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-10-25,4.175,92.75,11.171875,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-10-25,4.175,92.75,0.44827390479238344,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-10-25,4.175,92.75,0.44827390479238344,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-10-25,4.175,92.75,0.44827390479238344,True,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-10-25,4.175,92.75,11.171875,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-10-25,4.175,92.75,0.5261178762832764,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-10-25,4.175,92.75,0.5261178762832764,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-10-25,4.175,92.75,0.15031939322379323,True,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-10-25,4.175,92.75,0.0,True,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-11-03,2.475,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-11-03,2.475,0.0,10.071032460592013,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-11-03,2.475,0.0,10.071032460592013,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-11-03,2.475,0.0,25.666666666666668,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-11-03,2.475,0.0,10.071032460591969,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-11-03,2.475,0.0,10.071032460591969,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-11-03,2.475,0.0,25.666666666666668,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-11-03,2.475,0.0,5.289835231826085,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-11-03,2.475,0.0,5.289835231826085,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-11-03,2.475,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,no response,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,mean past rise,2026-11-06,0.0,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,linear (gain x rain),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,threshold,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,store,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,1,your wetting model (variant chosen on training events),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,no response,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,mean past rise,2026-11-06,0.0,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,linear (gain x rain),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,threshold,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,store,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, measured rain",1,your wetting model (variant chosen on training events),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,no response,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,mean past rise,2026-11-06,0.0,0.0,24.31578947368421,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,linear (gain x rain),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,threshold,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,store,2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,"walk-forward, ECMWF rain",1,your wetting model (variant chosen on training events),2026-11-06,0.0,0.0,0.0,False,43.299999999999955,no response
+openmeteo,leave-one-event-out,4,no response,2026-07-01,0.9500000000000001,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-07-01,0.9500000000000001,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-07-01,0.9500000000000001,0.0,51.044055599743345,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-07-01,0.9500000000000001,0.0,51.044055599743345,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-07-01,0.9500000000000001,0.0,36.84434014848622,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-01,0.9500000000000001,0.0,51.044055599743345,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-07-12,0.9416666666666668,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-07-12,0.9416666666666668,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-07-12,0.9416666666666668,0.0,50.589148027262496,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-07-12,0.9416666666666668,0.0,50.589148027262496,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-07-12,0.9416666666666668,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-12,0.9416666666666668,0.0,50.589148027262496,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-07-15,0.21666666666666667,937.5,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-07-15,0.21666666666666667,937.5,95.20588235294117,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-07-15,0.21666666666666667,937.5,11.161245983047714,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-07-15,0.21666666666666667,937.5,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-07-15,0.21666666666666667,937.5,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-15,0.21666666666666667,937.5,11.161245983047714,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-07-17,0.11666666666666665,74.25,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-07-17,0.11666666666666665,74.25,145.98529411764707,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-07-17,0.11666666666666665,74.25,6.20999440157156,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-07-17,0.11666666666666665,74.25,6.20999440157156,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-07-17,0.11666666666666665,74.25,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-17,0.11666666666666665,74.25,6.20999440157156,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-07-23,0.9208333333333332,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-07-23,0.9208333333333332,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-07-23,0.9208333333333332,0.0,49.45271098724518,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-07-23,0.9208333333333332,0.0,49.45271098724518,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-07-23,0.9208333333333332,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-07-23,0.9208333333333332,0.0,49.45271098724518,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-08-17,5.775,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-08-17,5.775,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-08-17,5.775,0.0,440.56526137325443,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-08-17,5.775,0.0,440.56526137325443,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-08-17,5.775,0.0,440.56526137325443,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-17,5.775,0.0,440.56526137325443,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-08-20,2.775,521.0,0.0,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,mean past rise,2026-08-20,2.775,521.0,119.70588235294117,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-08-20,2.775,521.0,111.60114080760357,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,threshold,2026-08-20,2.775,521.0,41.79561827907548,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,store,2026-08-20,2.775,521.0,0.0,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-20,2.775,521.0,0.0,True,30.800000000000182,store
+openmeteo,leave-one-event-out,4,no response,2026-08-21,1.0625,43.75,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-08-21,1.0625,43.75,147.77941176470588,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-08-21,1.0625,43.75,56.76102780728954,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-08-21,1.0625,43.75,56.76102780728954,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-08-21,1.0625,43.75,45.66037879296777,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-21,1.0625,43.75,56.76102780728954,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-08-25,0.024999999999999998,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,1.3324861229361846,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-08-25,0.024999999999999998,0.0,1.3324861229361846,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,1.3324861229361846,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-08-25,0.024999999999999998,0.0,197.0625,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,3.985157234804539,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-08-25,0.024999999999999998,0.0,197.0625,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,66.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-09-01,0.0,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-09-01,0.0,0.0,175.16666666666666,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-09-01,0.0,0.0,175.16666666666666,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-09-03,0.15,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-09-03,0.15,0.0,7.996473050328666,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-09-03,0.15,0.0,7.996473050328666,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,7.996473050328666,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-09-03,0.15,0.0,157.65,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-09-03,0.15,0.0,23.909506311552477,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-09-03,0.15,0.0,157.65,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-03,0.15,0.0,139.25,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-09-03,0.15,0.0,58.8048937540255,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-09-11,10.0,185.0,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-09-11,10.0,185.0,139.47058823529412,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-09-11,10.0,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-11,10.0,185.0,202.5,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-09-11,10.0,185.0,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-09-11,10.0,185.0,143.3181818181818,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-11,10.0,185.0,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-09-11,10.0,185.0,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-09-11,10.0,185.0,143.3181818181818,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-09-11,10.0,185.0,202.5,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-11,10.0,185.0,0.0,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-09-21,2.883333333333333,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-09-21,2.883333333333333,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-09-21,2.883333333333333,0.0,22.57714981898553,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-09-21,2.883333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-09-21,2.883333333333333,0.0,146.79166666666666,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-09-21,2.883333333333333,0.0,27.68144744117905,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-09-21,2.883333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-09-21,2.883333333333333,0.0,146.79166666666666,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-09-21,2.883333333333333,0.0,141.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-09-24,0.04166666666666667,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,2.2208321593937863,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-09-24,0.04166666666666667,0.0,2.2208321593937863,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,2.2208321593937863,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-09-24,0.04166666666666667,0.0,135.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,6.62719044707683,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-09-24,0.04166666666666667,0.0,135.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,160.75,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-09-24,0.04166666666666667,0.0,160.75,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-10-08,1.5791666666666666,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,86.07807615079471,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-10-08,1.5791666666666666,0.0,86.07807615079471,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-10-08,1.5791666666666666,0.0,37.19302306656062,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,86.07807615079471,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-10-08,1.5791666666666666,0.0,125.82142857142857,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,251.12868247784297,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-10-08,1.5791666666666666,0.0,170.28917149603143,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-10-08,1.5791666666666666,0.0,44.91737903500979,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-10-08,1.5791666666666666,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-10-08,1.5791666666666666,0.0,125.82142857142857,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-08,1.5791666666666666,0.0,290.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-10-08,1.5791666666666666,0.0,290.5,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-10-08,1.5791666666666666,0.0,240.2301412971314,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-08,1.5791666666666666,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,mean past rise,2026-10-22,6.3999999999999995,435.75,124.72058823529412,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-10-22,6.3999999999999995,435.75,256.9494400465346,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,threshold,2026-10-22,6.3999999999999995,435.75,256.9494400465346,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,store,2026-10-22,6.3999999999999995,435.75,516.6023067571225,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,no response,2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-10-22,6.3999999999999995,435.75,117.43333333333334,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-10-22,6.3999999999999995,435.75,195.7615546496862,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-10-22,6.3999999999999995,435.75,195.7615546496862,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-10-22,6.3999999999999995,435.75,544.3027958497775,True,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-10-22,6.3999999999999995,435.75,117.43333333333334,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-22,6.3999999999999995,435.75,581.167115366256,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-10-22,6.3999999999999995,435.75,581.167115366256,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-10-22,6.3999999999999995,435.75,538.4247958945963,True,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,435.75,0.0,True,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-10-24,2.5708333333333333,0.0,0.0,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-10-24,2.5708333333333333,0.0,150.35294117647058,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-10-24,2.5708333333333333,0.0,145.58392578354855,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-10-24,2.5708333333333333,0.0,145.58392578354855,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-10-24,2.5708333333333333,0.0,170.99270489824605,False,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,0.0,145.58392578354855,False,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-10-24,2.5708333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-10-24,2.5708333333333333,0.0,117.43333333333334,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-10-24,2.5708333333333333,0.0,78.6359890747763,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,threshold,2026-10-24,2.5708333333333333,0.0,78.6359890747763,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,store,2026-10-24,2.5708333333333333,0.0,185.4508985859663,False,30.800000000000182,no response
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-10-24,2.5708333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-10-24,2.5708333333333333,0.0,117.43333333333334,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-24,2.5708333333333333,0.0,103.99832590764582,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-10-24,2.5708333333333333,0.0,103.99832590764582,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-10-24,2.5708333333333333,0.0,47.097474640889224,False,30.800000000000182,no response
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,0.0,0.0,False,30.800000000000182,no response
+openmeteo,leave-one-event-out,4,no response,2026-10-25,4.175,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,mean past rise,2026-10-25,4.175,358.75,129.25,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,linear (gain x rain),2026-10-25,4.175,358.75,181.6204669679415,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,threshold,2026-10-25,4.175,358.75,181.6204669679415,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,store,2026-10-25,4.175,358.75,194.23205420566535,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,4,your wetting model (variant chosen on training events),2026-10-25,4.175,358.75,181.6204669679415,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,no response,2026-10-25,4.175,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,mean past rise,2026-10-25,4.175,358.75,137.328125,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,linear (gain x rain),2026-10-25,4.175,358.75,194.03757238212452,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,threshold,2026-10-25,4.175,358.75,194.03757238212452,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,store,2026-10-25,4.175,358.75,213.07568053507543,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",4,your wetting model (variant chosen on training events),2026-10-25,4.175,358.75,194.03757238212452,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,no response,2026-10-25,4.175,358.75,0.0,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,mean past rise,2026-10-25,4.175,358.75,137.328125,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,linear (gain x rain),2026-10-25,4.175,358.75,227.73271968201442,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,threshold,2026-10-25,4.175,358.75,227.73271968201442,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,store,2026-10-25,4.175,358.75,25.624187443657767,True,30.800000000000182,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",4,your wetting model (variant chosen on training events),2026-10-25,4.175,358.75,227.73271968201442,True,30.800000000000182,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-07-01,0.9500000000000001,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-07-01,0.9500000000000001,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-07-01,0.9500000000000001,0.0,39.502045412267485,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-07-01,0.9500000000000001,0.0,39.502045412267485,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-07-01,0.9500000000000001,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-01,0.9500000000000001,0.0,39.502045412267485,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-07-15,0.21666666666666667,271.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-07-15,0.21666666666666667,271.25,113.328125,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-07-15,0.21666666666666667,271.25,8.915160044715858,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-07-15,0.21666666666666667,271.25,8.915160044715858,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-07-15,0.21666666666666667,271.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-15,0.21666666666666667,271.25,8.915160044715858,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-07-17,0.11666666666666665,137.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-07-17,0.11666666666666665,137.25,121.703125,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-07-17,0.11666666666666665,137.25,4.822689408679493,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-07-17,0.11666666666666665,137.25,4.822689408679493,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-07-17,0.11666666666666665,137.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-17,0.11666666666666665,137.25,4.822689408679493,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-07-23,0.9208333333333332,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-07-23,0.9208333333333332,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-07-23,0.9208333333333332,0.0,38.27961218698608,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-07-23,0.9208333333333332,0.0,38.27961218698608,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-07-23,0.9208333333333332,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-07-23,0.9208333333333332,0.0,38.27961218698608,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-08-17,5.775,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-08-17,5.775,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-08-17,5.775,0.0,282.4824515562114,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-08-17,5.775,0.0,282.4824515562114,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-08-17,5.775,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-17,5.775,0.0,282.4824515562114,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-08-20,2.775,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-08-20,2.775,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-08-20,2.775,0.0,119.12949663256457,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-08-20,2.775,0.0,119.12949663256457,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-08-20,2.775,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-20,2.775,0.0,119.12949663256457,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-08-21,1.0625,167.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-08-21,1.0625,167.25,119.828125,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-08-21,1.0625,167.25,43.35287698293202,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-08-21,1.0625,167.25,43.35287698293202,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-08-21,1.0625,167.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-21,1.0625,167.25,43.35287698293202,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-08-25,0.024999999999999998,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,1.0352136607526086,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-08-25,0.024999999999999998,0.0,1.0352136607526086,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,1.0352136607526086,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-08-25,0.024999999999999998,0.0,82.25,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,0.1434870890212279,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,threshold,2026-08-25,0.024999999999999998,0.0,0.1434870890212279,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,store,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-08-25,0.024999999999999998,0.0,82.25,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-08-25,0.024999999999999998,0.0,2.869741780424558,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-08-25,0.024999999999999998,0.0,2.869741780424558,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-08-25,0.024999999999999998,0.0,0.0,False,18.460000000000036,no response
+openmeteo,leave-one-event-out,5,no response,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-09-01,0.0,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-09-01,0.0,0.0,71.96875,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,threshold,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,store,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-09-01,0.0,0.0,71.96875,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-01,0.0,0.0,0.0,False,18.460000000000036,no response
+openmeteo,leave-one-event-out,5,no response,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-09-03,0.15,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-09-03,0.15,0.0,6.211907217446139,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-09-03,0.15,0.0,6.211907217446139,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,6.211907217446139,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-09-03,0.15,0.0,63.97222222222222,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-09-03,0.15,0.0,0.8609103028265276,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,threshold,2026-09-03,0.15,0.0,0.8609103028265276,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,store,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-09-03,0.15,0.0,63.97222222222222,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-03,0.15,0.0,6.887282422612221,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-09-03,0.15,0.0,6.887282422612221,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-03,0.15,0.0,0.0,False,18.460000000000036,no response
+openmeteo,leave-one-event-out,5,no response,2026-09-11,10.0,312.0,0.0,True,18.460000000000036,store
+openmeteo,leave-one-event-out,5,mean past rise,2026-09-11,10.0,312.0,110.78125,True,18.460000000000036,store
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-09-11,10.0,312.0,501.09081223851103,True,18.460000000000036,store
+openmeteo,leave-one-event-out,5,threshold,2026-09-11,10.0,312.0,501.09081223851103,True,18.460000000000036,store
+openmeteo,leave-one-event-out,5,store,2026-09-11,10.0,312.0,931.4783088535308,True,18.460000000000036,store
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-11,10.0,312.0,931.4783088535308,True,18.460000000000036,store
+openmeteo,"walk-forward, measured rain",5,no response,2026-09-11,10.0,312.0,0.0,True,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-09-11,10.0,312.0,57.575,True,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-09-11,10.0,312.0,57.36468048951924,True,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,threshold,2026-09-11,10.0,312.0,57.36468048951924,True,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,store,2026-09-11,10.0,312.0,1016.0,True,18.460000000000036,no response
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-11,10.0,312.0,0.0,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-09-11,10.0,312.0,0.0,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-09-11,10.0,312.0,57.575,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-11,10.0,312.0,99.24089724686829,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-09-11,10.0,312.0,99.24089724686829,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-09-11,10.0,312.0,1016.0,True,18.460000000000036,no response
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-11,10.0,312.0,0.0,True,18.460000000000036,no response
+openmeteo,leave-one-event-out,5,no response,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-09-21,2.883333333333333,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-09-21,2.883333333333333,0.0,124.14321110236286,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-09-21,2.883333333333333,0.0,124.14321110236286,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,124.14321110236286,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-09-21,2.883333333333333,0.0,80.70454545454545,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-09-21,2.883333333333333,0.0,67.5211044381935,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,67.5211044381935,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-09-21,2.883333333333333,0.0,80.70454545454545,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-21,2.883333333333333,0.0,163.92406857827325,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-09-21,2.883333333333333,0.0,89.14285714285715,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-09-21,2.883333333333333,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-21,2.883333333333333,0.0,163.92406857827325,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-09-24,0.04166666666666667,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,1.7253649223223224,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-09-24,0.04166666666666667,0.0,1.7253649223223224,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,1.7253649223223224,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-09-24,0.04166666666666667,0.0,73.97916666666667,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,0.9224855443632536,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,0.9224855443632536,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-09-24,0.04166666666666667,0.0,73.97916666666667,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-09-24,0.04166666666666667,0.0,37.63741021002074,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-09-24,0.04166666666666667,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-09-24,0.04166666666666667,0.0,37.63741021002074,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-10-16,0.0,0.0,130.28125,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-10-16,0.0,0.0,68.28846153846153,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-10-16,0.0,0.0,68.28846153846153,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-16,0.0,0.0,0.0,False,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-10-22,6.3999999999999995,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-10-22,6.3999999999999995,443.0,102.59375,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-10-22,6.3999999999999995,443.0,223.6784873606625,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-10-22,6.3999999999999995,443.0,223.6784873606625,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-10-22,6.3999999999999995,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,443.0,223.6784873606625,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-10-22,6.3999999999999995,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-10-22,6.3999999999999995,443.0,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-10-22,6.3999999999999995,443.0,141.69216472046517,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-10-22,6.3999999999999995,443.0,44.571428571428555,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-10-22,6.3999999999999995,443.0,188.06083169072357,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,443.0,141.69216472046517,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-10-22,6.3999999999999995,443.0,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-10-22,6.3999999999999995,443.0,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-22,6.3999999999999995,443.0,420.648614013881,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-10-22,6.3999999999999995,443.0,980.5714285714288,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-10-22,6.3999999999999995,443.0,183.42256005709598,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-22,6.3999999999999995,443.0,420.648614013881,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-10-24,2.5708333333333333,221.5,116.4375,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-10-24,2.5708333333333333,221.5,102.84578348844235,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-10-24,2.5708333333333333,221.5,102.84578348844235,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-10-24,2.5708333333333333,221.5,134.62181112451964,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,221.5,102.84578348844235,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-10-24,2.5708333333333333,221.5,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-10-24,2.5708333333333333,221.5,56.916709396176444,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-10-24,2.5708333333333333,221.5,58.99038195859255,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,221.5,56.916709396176444,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-10-24,2.5708333333333333,221.5,63.410714285714285,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-24,2.5708333333333333,221.5,75.27396250774714,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-10-24,2.5708333333333333,221.5,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-24,2.5708333333333333,221.5,75.27396250774714,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,no response,2026-10-25,4.175,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,mean past rise,2026-10-25,4.175,532.25,97.015625,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,linear (gain x rain),2026-10-25,4.175,532.25,141.54412597311605,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,threshold,2026-10-25,4.175,532.25,141.54412597311605,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,store,2026-10-25,4.175,532.25,169.6444798105294,True,18.460000000000036,linear (gain x rain)
+openmeteo,leave-one-event-out,5,your wetting model (variant chosen on training events),2026-10-25,4.175,532.25,141.54412597311605,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,no response,2026-10-25,4.175,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,mean past rise,2026-10-25,4.175,532.25,88.71666666666667,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,linear (gain x rain),2026-10-25,4.175,532.25,134.0842370338408,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,threshold,2026-10-25,4.175,532.25,79.19881599456978,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,store,2026-10-25,4.175,532.25,149.30085279161906,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, measured rain",5,your wetting model (variant chosen on training events),2026-10-25,4.175,532.25,134.0842370338408,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,no response,2026-10-25,4.175,532.25,0.0,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,mean past rise,2026-10-25,4.175,532.25,88.71666666666667,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,linear (gain x rain),2026-10-25,4.175,532.25,157.3683260995976,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,threshold,2026-10-25,4.175,532.25,115.65541383334003,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,store,2026-10-25,4.175,532.25,17.954714624509364,True,18.460000000000036,linear (gain x rain)
+openmeteo,"walk-forward, ECMWF rain",5,your wetting model (variant chosen on training events),2026-10-25,4.175,532.25,157.3683260995976,True,18.460000000000036,linear (gain x rain)
