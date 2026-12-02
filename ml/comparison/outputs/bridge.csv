@@ -1,0 +1,1183 @@
+horizon,predictor,error,case,node,period
+1,persistence,3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,8.803571428571558,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,3.716761181070524,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-2.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,14.91071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-1.5243727334477626,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-12.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,28.125,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-11.50091594765081,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-4.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,1.8035714285715585,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-1.0188630404231844,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-12.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,4.910714285714221,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-8.649820045037814,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-21.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,19.625,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-17.005220445427312,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-1.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,4.3035714285715585,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-1.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,14.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-13.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,27.625,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-13.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,-1.1964285714284415,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,11.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,28.91071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,11.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,33.625,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,5.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,11.303571428571558,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,5.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,14.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-8.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,32.125,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-8.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,13.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,18.80357142857156,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,13.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-14.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,3.4107142857142208,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-14.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,persistence,-21.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,drift,19.625,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+7,model,-21.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-21.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,-15.696428571428442,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-15.668017710213917,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-23.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,-5.589285714285779,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-13.611315631548223,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-5.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,0.3035714285715585,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-5.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,20.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,4.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,9.803571428571558,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,4.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,0.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,17.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,0.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,4.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,10.303571428571558,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,4.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,6.410714285714221,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-8.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,-2.6964285714284415,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-8.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,-1.1964285714284415,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,22.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,27.80357142857156,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,34.02803005095757,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,22.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,39.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,46.56488307258496,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,2.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,8.303571428571558,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,13.898806249329482,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,persistence,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,drift,14.41071428571422,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+3,model,30.78458837154949,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-2.5,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,3.3035714285715585,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,8.461674338045214,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-3.0,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,drift,2.8035714285715585,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,model,8.424107784174794,1 as on 25 Sep (test 30 Aug-24 Sep),1,
+1,persistence,-62.5,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,-56.69642857142844,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,-56.608325807820165,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,-67.5,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,-61.69642857142844,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,-62.34728602984978,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,-3.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,2.8035714285715585,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,0.8103797281369225,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,persistence,-23.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,drift,-5.589285714285779,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,model,-12.10153415722425,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,-22.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,-16.19642857142844,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,-18.306740888158856,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,persistence,21.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,drift,38.41071428571422,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,model,31.593632025747866,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,2.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,7.8035714285715585,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,5.394827002797683,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,41.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,46.80357142857156,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,44.50554591110904,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,5.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,10.803571428571558,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,7.583358798210611,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,persistence,-20.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,drift,-2.5892857142857792,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,model,-12.120471049995103,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,7.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,12.803571428571558,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,9.585864264345219,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,persistence,-13.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,drift,4.410714285714221,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,model,-5.089579686403795,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,-32.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,-26.19642857142844,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,-29.289694112550933,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,persistence,-45.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,drift,-27.58928571428578,"2 same frozen fit, 25 Sep-8 Nov",1,
+3,model,-36.910811427047065,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,12.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,17.80357142857156,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,14.61425016180192,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,-25.0,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,drift,-19.19642857142844,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,model,-22.23536747629805,"2 same frozen fit, 25 Sep-8 Nov",1,
+1,persistence,7.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,15.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,12.462115170851575,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,38.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,62.9375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,53.75777032658834,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,0.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,58.1875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,27.991040339278698,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,37.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,45.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,43.41922260732326,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,30.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,54.9375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,51.91033345603728,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,-8.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,49.6875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,25.767026054815233,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,2.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,12.235733435495149,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-43.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,-18.0625,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,1.500749393748265,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,-52.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,5.6875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,13.121375117221305,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-1.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,7.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,18.590407006837268,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-34.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,-9.0625,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,7.165044927408417,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,-41.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,17.1875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,18.793245042702438,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-36.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,-27.6875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,-19.629835111318243,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-37.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,-12.0625,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,2.4857719358033137,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,-27.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,31.1875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,30.4149060525815,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,11.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,11.239223181858506,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-2.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,22.4375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,16.655736940121187,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,persistence,-12.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,drift,45.6875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+7,model,15.38651614105629,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-4.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,4.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,5.305887631166115,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-12.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,12.4375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,7.1898834424723645,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-1.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,6.8125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,5.892915846101005,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,21.9375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,13.22936056317667,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-7.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,1.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,-0.974891121098608,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,11.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,36.4375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,26.130115955884776,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,5.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,13.8125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,10.106529528140072,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,drift,21.9375,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+3,model,8.562117642148678,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,13.0,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,21.3125,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,18.4768945069477,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,-21.5,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,drift,-13.1875,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,model,-13.061744349847231,"3 refit per period, 24 Aug-8 Nov",1,2026-08-24
+1,persistence,4.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,9.861111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,4.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,persistence,0.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,drift,17.583333333333485,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,model,0.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,4.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,10.361111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,4.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,drift,6.583333333333485,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,model,-11.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,-8.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,-2.638888888888687,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,-8.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,-7.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,-1.1388888888886868,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,-7.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,22.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,27.861111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,34.02792003323839,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,persistence,22.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,drift,39.583333333333485,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,model,46.56693067349761,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,2.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,8.361111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,13.89870198698054,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,drift,14.583333333333485,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+3,model,30.784279351423265,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,-2.5,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,3.361111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,8.46157407404462,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,drift,2.861111111111313,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,model,8.424003290398105,"3 refit per period, 24 Aug-8 Nov",1,2026-09-07
+1,persistence,-62.5,"3 refit per period, 24 Aug-8 Nov",1,2026-10-05
+1,drift,-57.95555555555575,"3 refit per period, 24 Aug-8 Nov",1,2026-10-05
+1,model,-56.47860329603327,"3 refit per period, 24 Aug-8 Nov",1,2026-10-05
+1,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,1.5444444444442524,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,0.894276429324691,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,persistence,-23.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,drift,-9.366666666666788,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,model,-11.861572421792516,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,-22.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,-17.455555555555748,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,-18.225422941333818,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,persistence,21.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,drift,34.63333333333321,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,model,31.826881949369636,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,2.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,6.544444444444252,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,5.469574090216611,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,41.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,45.54444444444425,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,44.58273080048684,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,5.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,9.544444444444252,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,7.640239029740769,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,persistence,-20.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,drift,-6.366666666666788,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,model,-11.94698007718307,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,7.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,11.544444444444252,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,9.642799661070967,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,persistence,-13.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,drift,0.6333333333332121,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,model,-4.915408549491076,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,-32.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,-27.455555555555748,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,-29.230018767994807,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,persistence,-45.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,drift,-31.366666666666788,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+3,model,-36.73270418184393,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,12.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,16.544444444444252,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,14.671810557432764,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,-25.0,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,drift,-20.455555555555748,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,model,-22.174495971281885,"3 refit per period, 24 Aug-8 Nov",1,2026-10-19
+1,persistence,-10.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,8.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,0.6318575387101646,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-31.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,23.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-2.8657596259763523,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-72.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,54.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-11.493635675825772,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,0.4462192458813661,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-32.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,22.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-6.633273009565983,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-68.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,58.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-9.044326049844358,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-3.943836410567883,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-31.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,23.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-7.399563780032167,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-58.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,68.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,2.329819928564575,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,7.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-3.135655844879466,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-32.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,22.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-8.136108953544863,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-52.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,74.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,8.966109909326633,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-8.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,10.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-0.3200715245848187,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-30.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,24.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-5.492220204969954,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-13.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,5.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-4.680381584080578,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-28.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,26.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-2.0909815156935565,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-0.4917670963045566,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-14.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,40.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,14.40976529267732,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,3.0811671646915784,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,43.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,17.593985959176052,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,1.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,19.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,11.820365224290299,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,2.692453570194175,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-38.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,-20.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,0.4166501347583562,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-68.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,-14.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-20.330221388356676,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-84.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,42.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-9.525461488555948,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-15.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,3.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-10.47109169472219,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-55.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,71.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-12.386890033218151,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-15.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,2.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-10.275779828392842,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-16.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,38.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,2.6754771682656155,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-46.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,80.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-1.5888199930473093,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-9.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,44.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,10.245248073588982,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-37.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,88.5,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,6.951634652757548,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-2.7060089230694757,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-24.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,30.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-4.591275506761576,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,persistence,-48.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,drift,78.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+7,model,-8.423037928312851,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,0.5595118262117467,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-21.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,33.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-1.558288238243449,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,9.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-2.444778409903847,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-22.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,32.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-3.853125247043181,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,0.32697834544865145,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-18.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,36.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-1.6422127830905993,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,11.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-1.7353251825879852,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,persistence,-18.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,drift,36.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+3,model,-4.158740766999927,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-5.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,13.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-0.23386594595126553,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,drift,12.0,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,model,-2.189549638460676,1 as on 25 Sep (test 30 Aug-24 Sep),4,
+1,persistence,-11.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,7.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-6.414789398089852,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-21.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,33.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-6.2755786008794985,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-42.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,84.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-5.451703329900283,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,persistence,-143.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,drift,109.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,model,-73.53418957770691,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-6.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,12.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-0.7609417994344767,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-16.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,38.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-0.4279927226457403,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-39.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,87.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-1.956702932109465,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,persistence,-135.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,drift,117.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+14,model,-66.43329888465291,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-4.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,14.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,0.9001525966448298,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-15.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,39.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,1.3078156232354559,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-40.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,86.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-3.2991622830138567,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-6.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,12.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-0.5672035198560934,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-16.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,38.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,0.779854065154268,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-46.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,79.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-9.919584648537239,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-5.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,13.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,0.9748665464467194,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-15.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,39.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,1.3910787908353086,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-50.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,76.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-14.233898367160691,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-5.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,13.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,0.372191038563642,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-18.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,36.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-2.5035767559104443,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-71.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,55.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-36.0074346509075,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-5.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,13.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,0.044021205824947174,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-20.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,34.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-4.979168944812955,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-87.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,39.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-52.76031218129424,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-8.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,10.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-2.9197890002990334,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-25.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,28.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-10.743459919516681,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-101.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,25.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-68.08248624780663,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-7.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,11.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-2.1034011503388683,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-27.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,27.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-12.705188157696739,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,persistence,-96.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,drift,30.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+7,model,-64.47659595254322,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-10.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,7.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-5.720269768878552,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-46.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,8.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-31.40045674465796,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-9.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,8.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-4.881517238479319,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-56.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,-2.5,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-42.06087346760273,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-26.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-8.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-20.798669737300088,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-66.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,-12.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-52.45750908981063,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-21.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-3.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-16.380686491823326,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-43.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,11.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-30.972738057546394,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-19.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-1.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-15.278152860687214,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-3.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,15.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,0.6861012949641463,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-151.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-133.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-148.81215029118562,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-206.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,-152.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-199.74230207436563,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-39.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-21.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-36.879398787278205,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-77.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,-23.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-70.9173320255527,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-16.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,2.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-14.050752995901803,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,persistence,-38.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,drift,16.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+3,model,-32.082799378486925,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-22.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,-4.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,-19.987180242372688,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,0.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,drift,18.0,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,model,1.9551338597875656,"2 same frozen fit, 25 Sep-8 Nov",4,
+1,persistence,-12.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,7.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,52.434405065876035,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-28.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,31.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,48.85445843598359,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-10.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,9.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,41.72879966804999,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-27.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,32.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,40.377050726414154,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,13.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,35.57181375367077,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-22.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,37.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,39.71696260054114,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,8.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,27.972282677014846,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,14.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,24.084952195429423,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-10.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,9.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-0.4129671213822803,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-31.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,28.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,-5.630596158889375,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-9.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,10.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-0.48208916841076643,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-32.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,27.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,-9.126137667406283,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-12.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,7.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-4.735539869096328,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-31.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,28.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,-9.718849724354186,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,8.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-3.9085086298991882,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,persistence,-32.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,drift,27.111111111111086,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+3,model,-10.48128539710774,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-8.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,11.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-1.0748012253586694,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-13.0,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,drift,6.703703703703695,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,model,-5.497975541849883,"3 refit per period, 24 Aug-8 Nov",4,2026-08-24
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,10.846153846153811,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,3.0995571792386727,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,drift,39.53846153846143,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,model,17.651890830676848,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,1.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,17.84615384615381,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,11.842277239593159,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,10.846153846153811,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,2.7100564118450166,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-38.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,-21.15384615384619,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,0.06771398706769105,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,persistence,-68.5,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,drift,-17.961538461538566,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,model,-20.65940675166962,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,persistence,-84.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,drift,33.923076923076906,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,model,-9.80137782725592,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-15.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,1.8461538461538112,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,-10.461920330721796,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,persistence,-55.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,drift,62.923076923076906,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+7,model,-12.300595430556768,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-15.5,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,1.3461538461538112,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,-10.265200408015517,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,persistence,-16.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,drift,34.53846153846143,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,model,2.713296348395943,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,persistence,-9.5,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,drift,41.03846153846143,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,model,10.285233616495589,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-9.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,7.846153846153811,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,-2.693263139915871,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,persistence,-24.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,drift,26.538461538461434,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+3,model,-4.5519714482309155,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,10.846153846153811,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,0.5727953079181134,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-9.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,drift,7.846153846153811,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,model,-2.431503616233158,"3 refit per period, 24 Aug-8 Nov",4,2026-09-07
+1,persistence,-7.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,8.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-1.7645455218194002,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-18.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,29.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-4.235563420669223,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-49.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,60.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-17.447993705966383,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,10.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-0.260319251941155,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-21.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,26.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-9.32614514573038,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-48.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,61.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-16.280805162978368,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,9.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-2.210698646908668,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-27.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,20.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-15.506064424804208,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-48.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,61.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-15.078781455964418,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-10.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,5.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-6.855127246880556,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-27.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,20.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-14.085385737555043,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-47.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,62.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-12.525708853219385,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,4.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-6.440238531014984,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-21.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,26.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-6.357303038416603,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-42.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,67.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-5.65455605377565,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,9.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-0.790019959659503,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-16.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,31.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-0.5144214862330045,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-39.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,70.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-2.162303039259996,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-4.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,11.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,0.8729554522578837,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-15.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,32.11224489795927,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,1.2173029284992936,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,persistence,-40.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,drift,69.92857142857133,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+7,model,-3.5028616500896987,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,9.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-0.5973569788313853,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-16.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,31.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,0.6867214320777748,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,10.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,0.9417044550727951,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-15.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,32.11224489795927,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,1.3001039634723384,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,10.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,0.342373955836365,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-18.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,29.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-2.5895860080997863,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,10.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,0.01602555256317828,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,persistence,-20.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,drift,27.112244897959272,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+3,model,-5.062538534425357,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-8.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,7.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-2.9479855164993296,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-7.0,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,drift,8.704081632653015,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,model,-2.130578570489206,"3 refit per period, 24 Aug-8 Nov",4,2026-09-21
+1,persistence,-9.5,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,drift,4.158730158730123,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,model,-4.956692923724177,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,persistence,-56.5,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,drift,-15.523809523809632,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,model,-42.29590113522886,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,persistence,-26.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,drift,-12.341269841269877,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,model,-20.883332512257766,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,persistence,-66.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,drift,-25.023809523809632,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,model,-52.67794209490489,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,persistence,-21.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,drift,-7.341269841269877,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,model,-16.455875699246917,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,persistence,-43.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,drift,-2.023809523809632,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+3,model,-31.168507470323675,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,persistence,-19.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,drift,-5.341269841269877,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,model,-15.33873388340021,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,drift,10.658730158730123,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,model,0.6261021123234514,"3 refit per period, 24 Aug-8 Nov",4,2026-10-05
+1,persistence,-151.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,drift,-137.2391304347825,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,model,-148.84191410799644,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,persistence,-206.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,drift,-164.71739130434776,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,model,-199.82743268181366,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,persistence,-39.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,drift,-25.23913043478251,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,model,-36.908247746038796,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,persistence,-77.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,drift,-35.717391304347984,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,model,-71.00008150079475,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,persistence,-16.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,drift,-2.23913043478251,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,model,-14.077270827778193,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,persistence,-38.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,drift,3.2826086956520157,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+3,model,-32.16329781246213,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,persistence,-22.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,drift,-8.23913043478251,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,model,-20.01456292697776,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,persistence,0.0,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,drift,13.76086956521749,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,model,1.92853594229382,"3 refit per period, 24 Aug-8 Nov",4,2026-10-19
+1,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-7.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-1.0668629566102936,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-28.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-16.4354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,1.4381772793353775,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,persistence,-51.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,drift,-24.01612903225805,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,model,9.447220460422159,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-6.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-2.1451612903224486,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,4.32841996273919,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-17.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-5.935483870967801,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,9.831277611421228,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,persistence,-49.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,drift,-22.01612903225805,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,model,8.068619057100022,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-7.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-1.8233797267935188,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-14.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-2.4354838709678006,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,10.64275019519664,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,persistence,-45.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,drift,-18.01612903225805,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,model,9.110103742992578,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-0.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,3.3548387096775514,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,7.326237375475557,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-11.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,0.5645161290321994,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,11.926870087956559,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,persistence,-41.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,drift,-14.01612903225805,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,model,9.197254742645327,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-2.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,1.3548387096775514,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,5.139892546514602,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-22.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-10.9354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,0.6828058056112241,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,persistence,-50.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,drift,-23.51612903225805,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+7,model,-0.24347846371483683,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-8.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-4.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-0.5392598340336008,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-29.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-17.4354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,-5.19168229485922,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-12.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-8.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-3.9178269068697773,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-23.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-11.4354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,1.6663941599504142,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-9.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-5.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-0.7345955539558418,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-18.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-6.435483870967801,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,5.004564562704218,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-2.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,1.8548387096775514,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,5.394262019335656,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-19.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-7.435483870967801,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,-0.21783127594517282,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-3.1451612903224486,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,1.3368195983184705,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-10.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-6.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-4.634216601371463,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-38.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-34.64516129032245,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-32.916514093235946,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-93.5,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-81.9354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,-78.44174390439093,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-37.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-33.14516129032245,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-32.600348595780815,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-70.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-58.4354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,-53.81606482676034,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-18.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-14.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-12.924881215374171,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-31.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,-19.4354838709678,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,-12.857528611900761,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-15.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-11.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-8.290835015605353,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,2.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,5.854838709677551,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,8.358187619078763,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-8.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-4.145161290322449,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-1.8535962122309684,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-7.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,4.564516129032199,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,8.890929258807773,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,0.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,3.8548387096775514,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,5.114418838242273,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,persistence,-4.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,drift,7.564516129032199,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+3,model,9.44622401598781,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,1.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,4.854838709677551,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,5.630106632796469,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-5.0,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,drift,-1.1451612903224486,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,model,-1.2983014550509324,1 as on 25 Sep (test 30 Aug-24 Sep),5,
+1,persistence,-3.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,0.8548387096775514,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,1.7568479096175906,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-2.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,1.8548387096775514,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,2.519430191593983,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,persistence,-105.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,drift,-78.01612903225805,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,model,-83.52819572872204,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,persistence,-95.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,drift,-68.01612903225805,"2 same frozen fit, 25 Sep-8 Nov",5,
+7,model,-75.233340914167,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,8.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,11.854838709677551,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,8.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-250.5,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-246.64516129032268,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-191.83214577508807,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,persistence,-479.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,drift,-467.4354838709678,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,model,-324.3768668996065,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-193.5,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-189.64516129032268,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-167.04562732353088,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,persistence,-250.5,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,drift,-238.9354838709678,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,model,-181.2759718690122,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-35.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-31.14516129032245,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-32.93992161588494,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,persistence,-74.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,drift,-62.4354838709678,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,model,-68.09093386501308,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-22.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-18.14516129032245,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-20.106385305095046,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,persistence,-51.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,drift,-39.4354838709678,"2 same frozen fit, 25 Sep-8 Nov",5,
+3,model,-45.2516787118102,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-17.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-13.145161290322449,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-15.044626944033098,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,-12.0,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,drift,-8.145161290322449,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,model,-10.100666462682057,"2 same frozen fit, 25 Sep-8 Nov",5,
+1,persistence,3.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,6.579999999999927,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,10.700140925678625,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-2.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,8.739999999999782,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,19.34224826187301,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-47.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-21.940000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,16.485451721145182,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-2.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,1.0799999999999272,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,4.412516487041557,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-16.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-5.760000000000218,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,7.6004555562658425,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-56.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-30.940000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,10.315646508878672,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-2.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,1.0799999999999272,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,4.229590849152828,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-23.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-12.760000000000218,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,5.356893742557077,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-64.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-39.440000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,4.259148903716323,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-11.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-7.920000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-1.041651779928543,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-34.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-23.26000000000022,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,-1.9841217397001856,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-62.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-37.440000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,7.508794688426406,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-9.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-5.920000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,2.1689546733327916,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-33.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-22.76000000000022,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,-1.815144760799285,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-53.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-28.440000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,13.839695319527436,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-13.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-9.420000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-3.111424633104434,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-30.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-19.26000000000022,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,0.5462362792800377,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-52.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-26.940000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,11.277334772071754,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-7.420000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-0.8726748010276424,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-28.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-17.26000000000022,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,2.0136797942636804,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,persistence,-51.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,drift,-25.940000000000055,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+7,model,10.628935179553991,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-6.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-2.4200000000000728,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,4.530335713412114,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-17.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-6.760000000000218,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,10.365591229154234,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-7.420000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-1.6439811181207915,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-14.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-3.2600000000002183,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,11.124504366914607,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-0.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,3.0799999999999272,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,7.479236633862911,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-11.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-0.2600000000002183,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,12.375079610912508,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-2.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,1.0799999999999272,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,5.289248851172488,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,persistence,-22.5,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,drift,-11.760000000000218,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+3,model,1.1360187514274003,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-8.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-4.420000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-0.39340587412289096,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-12.0,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,drift,-8.420000000000073,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,model,-3.7598242256221965,"3 refit per period, 24 Aug-8 Nov",5,2026-08-24
+1,persistence,-2.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,2.7051282051284034,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,1.6055734707761076,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,persistence,-19.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,drift,-4.884615384615245,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,model,-8.603736903130539,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-7.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-2.2948717948715966,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-2.901825693496903,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-10.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-5.294871794871597,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-7.264277669935382,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-38.5,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-33.7948717948716,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-33.19233699179904,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,persistence,-93.5,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,drift,-79.38461538461524,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,model,-79.18561823540085,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-37.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-32.2948717948716,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-32.817690346658765,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,persistence,-70.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,drift,-55.884615384615245,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,model,-54.61554744105888,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-18.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-13.294871794871597,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-13.17559089694305,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,persistence,-31.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,drift,-16.884615384615245,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+3,model,-13.753762457373796,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,-15.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,-10.294871794871597,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,-8.622266197457066,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,2.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,drift,6.705128205128403,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,model,8.044094637026319,"3 refit per period, 24 Aug-8 Nov",5,2026-09-07
+1,persistence,0.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,drift,6.625,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,model,3.884602574899418,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,persistence,-4.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,drift,15.875,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,model,6.212936813976739,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,persistence,1.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,drift,7.625,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,model,4.516748376830492,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,drift,16.875,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+3,model,5.6617669611864585,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,persistence,-5.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,drift,1.625,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,model,-2.1884141377531705,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,persistence,1.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,drift,7.625,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,model,3.333432722109137,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,persistence,-3.0,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,drift,3.625,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+1,model,0.6130133691699484,"3 refit per period, 24 Aug-8 Nov",5,2026-09-21
+7,persistence,-95.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+7,drift,-51.5471698113206,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+7,model,-74.5892584047956,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+1,persistence,8.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+1,drift,14.207547169811278,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+1,model,8.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-05
+1,persistence,-250.5,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-244.67857142857133,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,-168.2806894319342,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,persistence,-479.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,drift,-461.5357142857142,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,model,-254.69722749686866,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,persistence,-193.5,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-187.67857142857133,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,-134.89622447980355,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,persistence,-250.5,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,drift,-233.03571428571422,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,model,-91.11713035772436,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,persistence,-35.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-29.17857142857156,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,5.1384992644125305,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,persistence,-74.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,drift,-56.53571428571422,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,model,35.119377189057104,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,persistence,-22.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-16.17857142857156,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,14.677050534975933,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,persistence,-51.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,drift,-33.53571428571422,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+3,model,48.9408346838145,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,persistence,-17.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-11.178571428571558,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,17.63198532181741,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,persistence,-12.0,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,drift,-6.1785714285715585,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
+1,model,20.970202001763028,"3 refit per period, 24 Aug-8 Nov",5,2026-10-19
