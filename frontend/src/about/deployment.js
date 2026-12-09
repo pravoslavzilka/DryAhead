@@ -1,27 +1,23 @@
-// Field deployment facts for the about page, maintained by hand: delivery
-// counts come from Supabase `readings` (nodes 1-5; a slot is one 20-minute
-// interval with at least one reading), history from the field log. Update
-// AS_OF together with the numbers. The charts read snapshot.json instead
-// (ml/option_one/export_presentation_snapshot.py --out ...).
+// Field deployment facts for the about page. Counts (readings, slots, days,
+// delivery per node) are generated into stats.json by
+// ml/option_one/export_about_stats.py; the charts and model scores read
+// snapshot.json (ml/option_one/export_presentation_snapshot.py --out ...).
+// What stays here is what only the field log knows: node status and history.
+import stats from './stats.json'
 
-export const AS_OF = '2026-10-12'
-export const DEPLOYED = '2026-06-29'
+export { stats as STATS }
+export const DEPLOYED = stats.deployed
+export const AS_OF = stats.as_of
 
-export const STATS = {
-  days: 105,
-  readings: 42003,
-  slots: 22008,
-  expectedSlots: 37975,
+// Hand-written status per node, as of STATUS_AS_OF. tone: ok | warn | off
+export const STATUS_AS_OF = '2026-12-08'
+export const NODE_STATUS = {
+  1: { tone: 'warn', status: 'Taken out in Nov for meadow work; being rebuilt' },
+  2: { tone: 'warn', status: 'Rebuilt 11 Oct; taken out in Nov; being rebuilt' },
+  3: { tone: 'off', status: 'Retired; its board now runs node 2' },
+  4: { tone: 'warn', status: 'Taken out in Nov for meadow work; being rebuilt' },
+  5: { tone: 'warn', status: 'Taken out in Nov for meadow work; being rebuilt' },
 }
-
-// tone: ok | warn | off
-export const NODES = [
-  { id: 1, tone: 'ok', status: 'In operation', days: 106, slots: 6121, rate: 80.6 },
-  { id: 2, tone: 'ok', status: 'Rebuilt, in operation since 11 Oct', days: 12, slots: 469, rate: 6.2 },
-  { id: 3, tone: 'off', status: 'Retired; its board now runs node 2', days: 46, slots: 2598, rate: 34.2 },
-  { id: 4, tone: 'ok', status: 'In operation', days: 106, slots: 6624, rate: 87.2 },
-  { id: 5, tone: 'warn', status: 'In operation; battery replaced 11 Oct', days: 101, slots: 6196, rate: 81.6 },
-]
 
 // kind: field | data | model | fault | fix
 export const HISTORY = [
@@ -47,4 +43,14 @@ export const HISTORY = [
     text: 'Six days without data until the battery was swapped.' },
   { date: '2026-10-11', kind: 'fix', title: 'Recovery and rebuild',
     text: 'Node 3’s full flash log (10,075 readings) was read out over USB, and 505 readings the radio had missed were backfilled. Its board was then reprogrammed and fitted into node 2’s body, and the new node 2 started reporting the same evening. Node 5 got a new battery.' },
+  { date: '2026-11-08', kind: 'field', title: 'Nodes come out for meadow work',
+    text: 'In November the nodes were taken out of the meadows so the land could be worked: node 4 first (last reading 8 November), the others by 29 November. Readings from these weeks show the nodes being moved and handled, not the soil.' },
+  { date: '2026-11-22', kind: 'data', title: 'Bench calibration with oven-dried soil',
+    text: '800 ml of oven-dried soil wetted step by step to 26.5 % water by volume while three bench probes read it. The fitted curve replaces the straight air-to-water line, which overstated the water in the soil.' },
+  { date: '2026-11-25', kind: 'fix', title: 'Dashboard switches to estimated water content',
+    text: 'The dashboard and the public pages now show provisional water content from the bench curve, with drought status first; model errors are reported in raw sensor counts.' },
+  { date: '2026-12-08', kind: 'model', title: 'Autumn refit held back',
+    text: 'Refitting both models on data through November made them worse, because the record now ends with the removal. The dashboard keeps the summer fit; the next fit will cut the record where the removal started.' },
+  { date: '2026-12-08', kind: 'fix', title: 'Rebuilding for the next season',
+    text: 'All nodes are being rebuilt with the lessons of the first season before they go back into the ground.' },
 ]

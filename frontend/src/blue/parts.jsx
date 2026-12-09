@@ -133,7 +133,7 @@ const GALLERY_T = {
 }
 const photoText = (photo, lang) => (lang === 'en' ? photo.en : photo)
 
-function Photo({ photo, big }) {
+function Photo({ photo, big, dir = '/blue/foto' }) {
   const lang = useLang()
   const [missing, setMissing] = useState(false)
   if (missing) {
@@ -143,7 +143,7 @@ function Photo({ photo, big }) {
       </div>
     )
   }
-  const base = `/blue/foto/${photo.name}`
+  const base = `${dir}/${photo.name}`
   return (
     <img
       src={`${base}-${big ? 1600 : 640}.webp`}
@@ -159,7 +159,7 @@ function Photo({ photo, big }) {
   )
 }
 
-export function Gallery() {
+export function Gallery({ photos = PHOTOS, dir }) {
   const lang = useLang()
   const t = GALLERY_T[lang]
   const cap = (ph) => photoText(ph, lang).caption
@@ -175,36 +175,36 @@ export function Gallery() {
     closeBtn.current?.focus()
     const onKey = (e) => {
       if (e.key === 'Escape') close()
-      if (e.key === 'ArrowRight') setOpen((i) => (i + 1) % PHOTOS.length)
-      if (e.key === 'ArrowLeft') setOpen((i) => (i - 1 + PHOTOS.length) % PHOTOS.length)
+      if (e.key === 'ArrowRight') setOpen((i) => (i + 1) % photos.length)
+      if (e.key === 'ArrowLeft') setOpen((i) => (i - 1 + photos.length) % photos.length)
     }
     document.addEventListener('keydown', onKey)
     document.body.style.overflow = 'hidden'
     return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
-  }, [open, close])
+  }, [open, close, photos.length])
 
   return (
     <>
       <div className="gallery">
-        {PHOTOS.map((ph, i) => (
+        {photos.map((ph, i) => (
           <button key={ph.name} className="g-item" onClick={(e) => { lastFocus.current = e.currentTarget; setOpen(i) }}
             aria-label={`${t.enlarge}: ${cap(ph)}`}>
-            <div className="g-img"><Photo photo={ph} /></div>
+            <div className="g-img"><Photo photo={ph} dir={dir} /></div>
             <div className="g-cap">{cap(ph)}</div>
           </button>
         ))}
       </div>
       {open != null && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label={cap(PHOTOS[open])} onClick={close}>
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={cap(photos[open])} onClick={close}>
           <figure onClick={(e) => e.stopPropagation()}>
-            <div className="g-img"><Photo photo={PHOTOS[open]} big /></div>
-            <figcaption>{cap(PHOTOS[open])} <span style={{ opacity: 0.7 }}>({open + 1}/{PHOTOS.length})</span></figcaption>
+            <div className="g-img"><Photo photo={photos[open]} big dir={dir} /></div>
+            <figcaption>{cap(photos[open])} <span style={{ opacity: 0.7 }}>({open + 1}/{photos.length})</span></figcaption>
           </figure>
           <button ref={closeBtn} className="lb-btn" style={{ top: 12, right: 12 }} onClick={close} aria-label={t.close}>✕</button>
           <button className="lb-btn" style={{ left: 8, top: '50%' }} aria-label={t.prev}
-            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i - 1 + PHOTOS.length) % PHOTOS.length) }}>‹</button>
+            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i - 1 + photos.length) % photos.length) }}>‹</button>
           <button className="lb-btn" style={{ right: 8, top: '50%' }} aria-label={t.next}
-            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i + 1) % PHOTOS.length) }}>›</button>
+            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i + 1) % photos.length) }}>›</button>
         </div>
       )}
     </>
@@ -282,7 +282,9 @@ export function LiveWidget({ snapshot }) {
     fetchLive().then((v) => !cancelled && setLive(v)).catch(() => !cancelled && setFailed(true))
     return () => { cancelled = true }
   }, [])
-  const lastIdx = snapshot.days.length - 1
+  // last day on which any live node has a value (the record can end in a gap)
+  let lastIdx = snapshot.days.length - 1
+  while (lastIdx > 0 && LIVE_NODES.every((id) => snapshot.nodes[id]?.water_content[lastIdx] == null)) lastIdx--
   const fallback = Object.fromEntries(LIVE_NODES.map((id) => [id, snapshot.nodes[id]?.water_content[lastIdx]]))
   return (
     <div>
