@@ -81,3 +81,6 @@ td.status { white-space: normal; }
 .tex .katex-display { margin: 0; }
 .katex { font-size: 1.05em; color: var(--ink); }
 td .katex { font-size: 1em; }
+
+/* wide figures (calibration plots): white plot background in both themes */
+.photo.fig img { background: #fff; }
