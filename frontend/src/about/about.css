@@ -31,3 +31,53 @@
 .pill.warn { color: var(--sun-text, var(--ink)); border-color: color-mix(in srgb, var(--sun) 55%, transparent); }
 .pill.off { color: var(--muted); border-style: dashed; }
 td.status { white-space: normal; }
+
+/* ---------- overview: facts strip, photos, status notice ---------- */
+.facts {
+  display: grid; gap: 1px; margin: 36px 0 0; padding: 0;
+  grid-template-columns: repeat(2, 1fr);
+  background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+}
+@media (min-width: 720px) { .facts { grid-template-columns: repeat(5, 1fr); } }
+.facts > div { background: var(--card); padding: 14px 16px; }
+.facts > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 720px) { .facts > div:last-child:nth-child(odd) { grid-column: auto; } }
+.facts dt { font-size: 0.78rem; color: var(--muted); }
+.facts dd { margin: 2px 0 0; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.photo { margin: 0; }
+.photo img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); background: var(--bg-2); }
+.photo a { display: block; cursor: zoom-in; }
+.photo figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+.hero-photo img { aspect-ratio: 4 / 3; object-fit: cover; box-shadow: var(--shadow); }
+.grid > .photo img { aspect-ratio: 3 / 4; object-fit: cover; }
+
+.notice {
+  padding: 12px 16px; border-radius: 12px; background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--warn) 40%, var(--line)); border-left: 4px solid var(--warn);
+}
+
+/* ---------- part two: documentation band + contents ---------- */
+.doc-band { background: var(--ink); color: var(--bg); padding: 40px 0; }
+.doc-band h2 { color: var(--bg); }
+.doc-toc {
+  list-style: none; counter-reset: toc; margin: 18px 0 0; padding: 0;
+  display: grid; gap: 6px 20px; grid-template-columns: repeat(2, 1fr);
+}
+@media (min-width: 720px) { .doc-toc { grid-template-columns: repeat(4, 1fr); } }
+.doc-toc li { counter-increment: toc; }
+.doc-toc a { color: var(--bg); text-decoration: none; opacity: 0.9; }
+.doc-toc a::before { content: counter(toc) "  "; font-weight: 700; opacity: 0.6; }
+.doc-toc a:hover { opacity: 1; text-decoration: underline; }
+.doc-toc a:focus-visible { outline-color: var(--bg); }
+
+/* ---------- model: numbered training steps ---------- */
+.steps-list { padding-left: 1.3em; margin: 0; }
+.steps-list li { margin-bottom: 0.7em; padding-left: 0.2em; }
+.steps-list li::marker { font-weight: 700; color: var(--leaf); }
+
+/* ---------- LaTeX (KaTeX) ---------- */
+.tex { overflow-x: auto; overflow-y: hidden; padding: 4px 0; margin: 6px 0 10px; -webkit-overflow-scrolling: touch; }
+.tex .katex-display { margin: 0; }
+.katex { font-size: 1.05em; color: var(--ink); }
+td .katex { font-size: 1em; }
