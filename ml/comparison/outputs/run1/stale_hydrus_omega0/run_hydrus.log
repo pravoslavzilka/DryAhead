@@ -1,0 +1,63 @@
+  HYDRUS library openmeteo seed 0: 452s
+  HYDRUS library sliac seed 0: 460s
+  HYDRUS library vigla seed 0: 418s
+  HYDRUS library zajezova seed 0: 482s
+  HYDRUS library zajezova seed 1: 482s
+  HYDRUS library zajezova seed 2: 475s
+84 jobs, 0 already saved, 2 workers
+  done zajezova node 1 fold 2026-08-24 seed 0 in 44s
+  done zajezova node 1 fold 2026-09-07 seed 0 in 52s
+  done zajezova node 1 fold 2026-09-21 seed 0 in 64s
+  done zajezova node 1 fold 2026-10-05 seed 0 in 70s
+  done zajezova node 4 fold 2026-08-24 seed 0 in 44s
+  done zajezova node 1 fold 2026-10-19 seed 0 in 80s
+  done zajezova node 4 fold 2026-09-21 seed 0 in 59s
+  done zajezova node 4 fold 2026-10-05 seed 0 in 59s
+  done zajezova node 4 fold 2026-10-19 seed 0 in 71s
+  done zajezova node 5 fold 2026-08-24 seed 0 in 47s
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\process.py", line 264, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\process.py", line 213, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\projects\DryAhead\ml\comparison\run_a.py", line 132, in checkpointed_job
+    result = job(args)
+             ^^^^^^^^^
+  File "D:\projects\DryAhead\ml\comparison\run_a.py", line 109, in job
+    preds = np.vstack([model.predict(sp, np.array([o]), H) for sp, o in zip(spliced, origins)])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\DryAhead\ml\comparison\models.py", line 379, in predict
+    theta = self.theta_for(s, last)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\DryAhead\ml\comparison\models.py", line 372, in theta_for
+    raise RuntimeError("HYDRUS-1D failed on forecast weather")
+RuntimeError: HYDRUS-1D failed on forecast weather
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\projects\DryAhead\ml\comparison\run_a.py", line 189, in <module>
+    main([int(a) for a in sys.argv[1:]] or [0, 1, 2], n_workers)
+  File "D:\projects\DryAhead\ml\comparison\run_a.py", line 168, in main
+    for r, p in ex.map(checkpointed_job, jobs):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\process.py", line 636, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+RuntimeError: HYDRUS-1D failed on forecast weather

@@ -1,5 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useInView, useReducedMotion, useLang, fmtDate } from './ui'
+import { rawToWaterContent, STATUS_META, STALE_AFTER_MS } from '../lib/calibration'
+import { currentRaw } from '../lib/droughtForecast'
+import { dryLimit, sensorStatus } from '../lib/droughtStatus'
 
 // ------------------------------------------------------- a sensor's 20 minutes
 
@@ -130,7 +133,7 @@ const GALLERY_T = {
 }
 const photoText = (photo, lang) => (lang === 'en' ? photo.en : photo)
 
-function Photo({ photo, big, dir = '/blue/foto' }) {
+function Photo({ photo, big }) {
   const lang = useLang()
   const [missing, setMissing] = useState(false)
   if (missing) {
@@ -140,7 +143,7 @@ function Photo({ photo, big, dir = '/blue/foto' }) {
       </div>
     )
   }
-  const base = `${dir}/${photo.name}`
+  const base = `/blue/foto/${photo.name}`
   return (
     <img
       src={`${base}-${big ? 1600 : 640}.webp`}
@@ -156,7 +159,7 @@ function Photo({ photo, big, dir = '/blue/foto' }) {
   )
 }
 
-export function Gallery({ photos = PHOTOS, dir }) {
+export function Gallery() {
   const lang = useLang()
   const t = GALLERY_T[lang]
   const cap = (ph) => photoText(ph, lang).caption
@@ -172,36 +175,36 @@ export function Gallery({ photos = PHOTOS, dir }) {
     closeBtn.current?.focus()
     const onKey = (e) => {
       if (e.key === 'Escape') close()
-      if (e.key === 'ArrowRight') setOpen((i) => (i + 1) % photos.length)
-      if (e.key === 'ArrowLeft') setOpen((i) => (i - 1 + photos.length) % photos.length)
+      if (e.key === 'ArrowRight') setOpen((i) => (i + 1) % PHOTOS.length)
+      if (e.key === 'ArrowLeft') setOpen((i) => (i - 1 + PHOTOS.length) % PHOTOS.length)
     }
     document.addEventListener('keydown', onKey)
     document.body.style.overflow = 'hidden'
     return () => { document.removeEventListener('keydown', onKey); document.body.style.overflow = '' }
-  }, [open, close, photos.length])
+  }, [open, close])
 
   return (
     <>
       <div className="gallery">
-        {photos.map((ph, i) => (
+        {PHOTOS.map((ph, i) => (
           <button key={ph.name} className="g-item" onClick={(e) => { lastFocus.current = e.currentTarget; setOpen(i) }}
             aria-label={`${t.enlarge}: ${cap(ph)}`}>
-            <div className="g-img"><Photo photo={ph} dir={dir} /></div>
+            <div className="g-img"><Photo photo={ph} /></div>
             <div className="g-cap">{cap(ph)}</div>
           </button>
         ))}
       </div>
       {open != null && (
-        <div className="lightbox" role="dialog" aria-modal="true" aria-label={cap(photos[open])} onClick={close}>
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label={cap(PHOTOS[open])} onClick={close}>
           <figure onClick={(e) => e.stopPropagation()}>
-            <div className="g-img"><Photo photo={photos[open]} big dir={dir} /></div>
-            <figcaption>{cap(photos[open])} <span style={{ opacity: 0.7 }}>({open + 1}/{photos.length})</span></figcaption>
+            <div className="g-img"><Photo photo={PHOTOS[open]} big /></div>
+            <figcaption>{cap(PHOTOS[open])} <span style={{ opacity: 0.7 }}>({open + 1}/{PHOTOS.length})</span></figcaption>
           </figure>
           <button ref={closeBtn} className="lb-btn" style={{ top: 12, right: 12 }} onClick={close} aria-label={t.close}>✕</button>
           <button className="lb-btn" style={{ left: 8, top: '50%' }} aria-label={t.prev}
-            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i - 1 + photos.length) % photos.length) }}>‹</button>
+            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i - 1 + PHOTOS.length) % PHOTOS.length) }}>‹</button>
           <button className="lb-btn" style={{ right: 8, top: '50%' }} aria-label={t.next}
-            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i + 1) % photos.length) }}>›</button>
+            onClick={(e) => { e.stopPropagation(); setOpen((i) => (i + 1) % PHOTOS.length) }}>›</button>
         </div>
       )}
     </>
@@ -214,7 +217,8 @@ const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL
 const SUPABASE_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY
 const LIVE_NODES = [1, 4, 5]
 const LIVE_TIMEOUT_MS = 4000
-const STALE_MS = 3 * 3600 * 1000
+// enough for 24 h of every live node, including resent duplicates
+const LIVE_ROWS = 400
 
 async function fetchLive() {
   if (!SUPABASE_URL || !SUPABASE_KEY) throw new Error('not configured')
@@ -225,15 +229,21 @@ async function fetchLive() {
   }).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() })
   try {
     const [cal, rows] = await Promise.all([
-      get(`sensor_calibration?select=node_id,air,water&node_id=in.(${LIVE_NODES})`),
-      get(`readings?select=node_id,raw,received_at&node_id=in.(${LIVE_NODES})&order=received_at.desc&limit=60`),
+      get(`sensor_calibration?select=node_id,air,water,dry_soil&node_id=in.(${LIVE_NODES})`),
+      get(`readings?select=node_id,raw,received_at&node_id=in.(${LIVE_NODES})&order=received_at.desc&limit=${LIVE_ROWS}`),
     ])
     const out = {}
     for (const id of LIVE_NODES) {
       const c = cal.find((x) => x.node_id === id)
-      const r = rows.find((x) => x.node_id === id)
-      if (!c || !r || Date.now() - Date.parse(r.received_at) > STALE_MS) continue
-      out[id] = { pct: Math.min(100, Math.max(0, ((c.air - r.raw) / (c.air - c.water)) * 100)), at: Date.parse(r.received_at) }
+      // same rules as the dashboard: status from the 24 h median raw reading
+      const history = rows
+        .filter((x) => x.node_id === id)
+        .map((x) => ({ t: Date.parse(x.received_at), raw: x.raw }))
+        .reverse()
+      const last = history.at(-1)
+      if (!c || !last || Date.now() - last.t > STALE_AFTER_MS) continue
+      const status = sensorStatus(currentRaw(history) ?? last.raw, dryLimit(id, c), c, last.t, STALE_AFTER_MS)
+      out[id] = { status, pct: rawToWaterContent(last.raw, c), at: last.t }
     }
     if (!Object.keys(out).length) throw new Error('no fresh data')
     return out
@@ -242,21 +252,23 @@ async function fetchLive() {
   }
 }
 
-/** Latest humidity per node; silently falls back to the snapshot's last day. */
+/** Status per node, live; silently falls back to the saved water content of the snapshot's last day. */
 const LIVE_T = {
   sk: {
     live: 'Práve teraz, priamo zo senzorov',
     saved: (d) => `Stav k ${d} (uložené dáta)`,
     loading: 'Načítavam aktuálne hodnoty…',
     node: 'Uzol',
-    moisture: 'vlhkosť pôdy',
+    water: 'odhad obsahu vody',
+    status: { stress: 'Odhadovaný stres', verydry: 'Veľmi sucho', drying: 'Presychá', moist: 'Vlhko', unknown: 'Neznáme' },
   },
   en: {
     live: 'Right now, straight from the sensors',
     saved: (d) => `As of ${d} (saved data)`,
     loading: 'Loading current values…',
     node: 'Node',
-    moisture: 'soil moisture',
+    water: 'est. water content',
+    status: Object.fromEntries(['stress', 'verydry', 'drying', 'moist', 'unknown'].map((k) => [k, STATUS_META[k].label])),
   },
 }
 
@@ -270,10 +282,8 @@ export function LiveWidget({ snapshot }) {
     fetchLive().then((v) => !cancelled && setLive(v)).catch(() => !cancelled && setFailed(true))
     return () => { cancelled = true }
   }, [])
-  // last day on which any live node has a value (the record can end in an outage)
-  let lastIdx = snapshot.days.length - 1
-  while (lastIdx > 0 && LIVE_NODES.every((id) => snapshot.nodes[id]?.humidity[lastIdx] == null)) lastIdx--
-  const fallback = Object.fromEntries(LIVE_NODES.map((id) => [id, snapshot.nodes[id]?.humidity[lastIdx]]))
+  const lastIdx = snapshot.days.length - 1
+  const fallback = Object.fromEntries(LIVE_NODES.map((id) => [id, snapshot.nodes[id]?.water_content[lastIdx]]))
   return (
     <div>
       <div className="small muted" style={{ marginBottom: 8 }} aria-live="polite">
@@ -283,12 +293,19 @@ export function LiveWidget({ snapshot }) {
       </div>
       <div className="live">
         {LIVE_NODES.map((id) => {
-          const v = live ? live[id]?.pct : fallback[id]
+          const node = live?.[id]
+          const v = live ? node?.pct : fallback[id]
+          const water = v == null ? '–' : `≈${Math.round(v)} %`
           return (
             <div key={id} className="live-node">
               <div className="small muted">{t.node} {id}</div>
-              <div className="v">{v == null ? '–' : `${Math.round(v)} %`}</div>
-              <div className="small muted">{t.moisture}</div>
+              <div className="v">{water}</div>
+              <div className="small muted">{t.water}</div>
+              {node && (
+                <div className="small" style={{ color: STATUS_META[node.status].color, fontWeight: 600 }}>
+                  {t.status[node.status]}
+                </div>
+              )}
             </div>
           )
         })}

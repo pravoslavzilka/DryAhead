@@ -1,0 +1,73 @@
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-stationary starting autoregressive parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+C:\Users\Pravoslav\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\LocalCache\local-packages\Python312\site-packages\statsmodels\tsa\statespace\mlemodel.py:679: EstimationWarning: Non-invertible starting MA parameters found. Using zeros as starting parameters.
+  start_params = self.start_params
+  drying: node 1 period 2026-08-24 done
+1/30 zajezova node 1 2026-08-24: 17s
+  drying: node 1 period 2026-09-07 done
+2/30 zajezova node 1 2026-09-07: 10s
+3/30 zajezova node 1 2026-09-21: 1s
+  drying: node 1 period 2026-10-05 done
+4/30 zajezova node 1 2026-10-05: 14s
+  drying: node 1 period 2026-10-19 done
+5/30 zajezova node 1 2026-10-19: 15s
+  drying: node 4 period 2026-08-24 done
+6/30 zajezova node 4 2026-08-24: 11s
+  drying: node 4 period 2026-09-07 done
+7/30 zajezova node 4 2026-09-07: 13s
+  drying: node 4 period 2026-09-21 done
+8/30 zajezova node 4 2026-09-21: 16s
+  drying: node 4 period 2026-10-05 done
+9/30 zajezova node 4 2026-10-05: 13s
+  drying: node 4 period 2026-10-19 done
+10/30 zajezova node 4 2026-10-19: 12s
+  drying: node 5 period 2026-08-24 done
+11/30 zajezova node 5 2026-08-24: 12s
+  drying: node 5 period 2026-09-07 done
+12/30 zajezova node 5 2026-09-07: 12s
+  drying: node 5 period 2026-09-21 done
+13/30 zajezova node 5 2026-09-21: 12s
+  drying: node 5 period 2026-10-05 done
+14/30 zajezova node 5 2026-10-05: 9s
+  drying: node 5 period 2026-10-19 done
+15/30 zajezova node 5 2026-10-19: 13s
+  drying: node 1 period 2026-08-24 done
+16/30 openmeteo node 1 2026-08-24: 13s
+  drying: node 1 period 2026-09-07 done
+17/30 openmeteo node 1 2026-09-07: 11s
+18/30 openmeteo node 1 2026-09-21: 1s
+  drying: node 1 period 2026-10-05 done
+19/30 openmeteo node 1 2026-10-05: 12s
+  drying: node 1 period 2026-10-19 done
+20/30 openmeteo node 1 2026-10-19: 13s
+  drying: node 4 period 2026-08-24 done
+21/30 openmeteo node 4 2026-08-24: 10s
+  drying: node 4 period 2026-09-07 done
+22/30 openmeteo node 4 2026-09-07: 11s
+  drying: node 4 period 2026-09-21 done
+23/30 openmeteo node 4 2026-09-21: 14s
+  drying: node 4 period 2026-10-05 done
+24/30 openmeteo node 4 2026-10-05: 12s
+  drying: node 4 period 2026-10-19 done
+25/30 openmeteo node 4 2026-10-19: 12s
+  drying: node 5 period 2026-08-24 done
+26/30 openmeteo node 5 2026-08-24: 11s
+  drying: node 5 period 2026-09-07 done
+27/30 openmeteo node 5 2026-09-07: 12s
+  drying: node 5 period 2026-09-21 done
+28/30 openmeteo node 5 2026-09-21: 11s
+  drying: node 5 period 2026-10-05 done
+29/30 openmeteo node 5 2026-10-05: 11s
+  drying: node 5 period 2026-10-19 done
+30/30 openmeteo node 5 2026-10-19: 14s
+wrote dry.csv.gz

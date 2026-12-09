@@ -1,0 +1,171 @@
+{
+ "frozen_on": "2026-11-26",
+ "trained_on_data_to": "2026-11-08",
+ "count_events_starting_after": "2026-11-27",
+ "nodes": {
+  "1": {
+   "train_events": 14,
+   "current wetting model": {
+    "model": "store",
+    "floor": 1707.0,
+    "gain": 9.2195820414508,
+    "s_top": 16.4
+   },
+   "C1 'none' removed": {
+    "model": "store",
+    "floor": 1707.0,
+    "gain": 9.2195820414508,
+    "s_top": 16.4
+   },
+   "soil water index": {
+    "s_max": 18.97715511507879,
+    "T": 20.49969882487431,
+    "gain": 747.2628845192135
+   },
+   "C2 trained on all days": {
+    "gain": 74.93034637831104,
+    "s_top": 22.033555919886293,
+    "kind": "store",
+    "loss": 2648.789243865406
+   },
+   "C3 all days + delay": {
+    "gain": 13.640576999469744,
+    "s_top": 1.5999989684796887,
+    "k": 0.18535117948636942,
+    "kind": "store",
+    "loss": 2009.362670817244
+   },
+   "E1 total rain": {
+    "gain": 2.826982103434954,
+    "shape": null
+   },
+   "E2 hourly store": {
+    "gain": 274.23209325589414,
+    "shape": [
+     24.0
+    ]
+   },
+   "E3 hourly store + delay": {
+    "gain": 299.99965472915386,
+    "shape": [
+     24.0,
+     32.0
+    ]
+   },
+   "E4 rain x dryness before": {
+    "gain": 2.826982103434954,
+    "shape": [
+     0.0
+    ]
+   }
+  },
+  "4": {
+   "train_events": 11,
+   "current wetting model": {
+    "model": "linear",
+    "floor": 1678.0,
+    "gain": 35.22761928966261
+   },
+   "C1 'none' removed": {
+    "model": "linear",
+    "floor": 1678.0,
+    "gain": 35.22761928966261
+   },
+   "soil water index": {
+    "s_max": 3.207322148902726,
+    "T": 24.766702032984803,
+    "gain": 3999.998576718493
+   },
+   "C2 trained on all days": {
+    "gain": 56.12360745811671,
+    "s_top": 4.366433103088712,
+    "kind": "store",
+    "loss": 2588.9524528018765
+   },
+   "C3 all days + delay": {
+    "gain": 56.780026727006245,
+    "s_top": 4.39933781723817,
+    "k": 0.9843276228040831,
+    "kind": "store",
+    "loss": 2584.541464259053
+   },
+   "E1 total rain": {
+    "gain": 35.49591713490521,
+    "shape": null
+   },
+   "E2 hourly store": {
+    "gain": 43.091663440121856,
+    "shape": [
+     3.0
+    ]
+   },
+   "E3 hourly store + delay": {
+    "gain": 43.091663440121856,
+    "shape": [
+     3.0,
+     0.5
+    ]
+   },
+   "E4 rain x dryness before": {
+    "gain": 103.28637726317532,
+    "shape": [
+     1.25
+    ]
+   }
+  },
+  "5": {
+   "train_events": 11,
+   "current wetting model": {
+    "model": "linear",
+    "floor": 1739.0,
+    "gain": 15.77684161811945
+   },
+   "C1 'none' removed": {
+    "model": "linear",
+    "floor": 1739.0,
+    "gain": 15.77684161811945
+   },
+   "soil water index": {
+    "s_max": 3.2289352429360036,
+    "T": 40.68060080229624,
+    "gain": 3457.945452584252
+   },
+   "C2 trained on all days": {
+    "gain": 34.60202011470564,
+    "s_top": 13.581864009160224,
+    "kind": "store",
+    "loss": 3091.703173760988
+   },
+   "C3 all days + delay": {
+    "gain": 152.51207947717137,
+    "s_top": 21.78697363012997,
+    "k": 0.6770389121999527,
+    "kind": "store",
+    "loss": 3117.810077518924
+   },
+   "E1 total rain": {
+    "gain": 15.629261004482247,
+    "shape": null
+   },
+   "E2 hourly store": {
+    "gain": 49.82825801253514,
+    "shape": [
+     15.0
+    ]
+   },
+   "E3 hourly store + delay": {
+    "gain": 79.1026240785424,
+    "shape": [
+     14.5,
+     64.0
+    ]
+   },
+   "E4 rain x dryness before": {
+    "gain": 15.629261004482247,
+    "shape": [
+     0.0
+    ]
+   }
+  }
+ }
+}
